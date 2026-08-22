@@ -1,0 +1,2180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root>
+  <CurrentUser ID="1" Language="eng" GraphicsSettings="High" TexturesQuality="High" LocationsQuality="High" LastSaveSlot="0">
+    <Sounds>
+      <Sound Value="1" Mute="0" />
+      <Music Value="1" Mute="0" />
+    </Sounds>
+    <WatchedVideos>
+      <Video Name="/storage/emulated/0/Android/data/com.nekki.shadowfight/files/gamedata/bundles/shadow_gate.mp4" WatchedCount="1" />
+      <Video Name="/storage/emulated/0/Android/data/com.nekki.shadowfight/files/gamedata/bundles/Shadow_fight_ending.mp4" WatchedCount="1" />
+    </WatchedVideos>
+  </CurrentUser>
+  <Warriors>
+    <Warrior ID="1" FirstName="NAME_SHADOW" Avatar="avatar_human" Voice="Male" Money="308696653900000000" Bonus="9999975704" Strength="203343" Stamina="303443" Level="52" Experience="88000000" Power="5" PowerSyncTime="1378445901" Difficulty="50" LastLotteryEnterTime="0" LastLotteryPlayTime="0" LotteryDaysMax="6" LotteryDays="0" RateTime="0" Skeleton="Skeleton" Armor="ARMOR_SUPER_NIGHTFALL" Helm="HELM_SUPER_PLUMED" Weapon="WEAPON_KEEN_KATANA" Ranged="RANGED_CIRCULAR_SAW" Magic="MAGIC_SAWMILL" ShowUpgrades="1" ArenaRating="0" ArenaRank="0" Tutorial="END" Tactic="Player" CurrentZone="ZONE_7" PaymentActionsResendRequestCompleted="1" SaveSlot="0" InstallID="77335333" ServerUserID="1316359346" AskedForDumps="1" Language="eng" RaidTutorialStep="TutorialComplete" RaidTutorialGemsTaken="" ClanTutorial="" RaidTop100Focus="CurrentTop" RaidRemindRandomRule="1" RemindClanRaidLeave="1" RemindClanRaidKick="1" RaidRemindNewKeys="0" RemindNewShards="0" RaidToggleIsVisible="1" ShowBuyConsumablesConfirmation="1" RemindResetClanRaiting="1" UnconfirmedLedgerIDs="" FightIDS="ZONE_7|C3_FightWithMay_ECLIPSEMODE|1" MapFocus="ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE" PaymentCount="1" PaidMoney="10322300" PaidBonus="0" ShowForge="1" PeriodicPlayTime="1776253874" EclipseMode="On" MapMaskColor="#83624BFF" IndexSlider="0" DenominationDigits="7" CoinIcon="MiscSprites.credit">
+      <Items>
+        <Item Name="Body" Equipped="0" Count="1" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="Head" Equipped="0" Count="1" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="Fists" Equipped="0" Count="1" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="NoRanged" Equipped="0" Count="1" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="NoMagic" Equipped="0" Count="1" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="Unlimited_Energy" Equipped="1" Count="1" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="WEAPON_KNIVES" Equipped="0" Count="1" UpgradeLevel="100" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="drop_name_blueseal" Equipped="0" Count="0" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="HELM_CONICAL_HAT" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_SHIELDING_HELM">
+              <Set Aspect="1893" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_KUNAI" Equipped="0" Count="1" UpgradeLevel="5200" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade" />
+        <Item Name="WEAPON_HW14_SCYTHE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_LIFESTEAL_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_BLOOD_MASTER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_OVERHEAT_DEFENSE_ARMOR">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_ROBE" Equipped="0" Count="1" UpgradeLevel="200" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Item">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REJUVENATION_ARMOR">
+              <Set Aspect="1878" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_SUPER_CHAKRAM_BLADES" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_LIFESTEAL_RANGED">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="drop_name_greenseal" Equipped="0" Count="0" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="0" AcquireType="Upgrade" />
+        <Item Name="MAGIC_ENERGY_BALL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade" />
+        <Item Name="MAGIC_FIRE_BALL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_WEAKNESS_MAGIC">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_SUPER_SHURIKEN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_RANGED">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="drop_name_redseal" Equipped="0" Count="0" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="0" AcquireType="Upgrade" />
+        <Item Name="drop_name_purpleseal" Equipped="0" Count="0" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="0" AcquireType="Upgrade" />
+        <Item Name="WEAPON_SUPER_GLAIVE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1870" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_FIRE_PILLAR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLOODRAGE_MAGIC">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_SILVER_SHURIKENS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade" />
+        <Item Name="HELM_SUPER_SCARAB" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_HELM">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_DARK" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_SHIELDING_ARMOR">
+              <Set Aspect="1877" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_SUPER_HALO" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REGENERATION_ARMOR">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="drop_name_orangeseal" Equipped="0" Count="0" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="0" AcquireType="Upgrade" />
+        <Item Name="drop_name_jadeseal" Equipped="0" Count="0" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="0" AcquireType="Upgrade" />
+        <Item Name="WEAPON_SUPER_FANS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1861" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_BRUTE_BREASTPLATE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_MAGIC_PAIN_RECHARGE_ARMOR">
+              <Set Aspect="1867" Chance="0.5" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_SUPER_SECOND_WIND" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REGENERATION_HELM">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_FIRE_SPLASH" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_MAGIC">
+              <Set Aspect="1842" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_ASTEROID" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_WEAKNESS_MAGIC">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_SUPER_DAGGERS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_RANGED">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_KEEN_KATANA" Equipped="1" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_LIFESTEAL_WEAPON">
+              <Set Aspect="10000" />
+            </Perk>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SUPER_DAISHO" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_PRECISION_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+            <Perk Name="PERK_ITEM_SPECIAL_INTOXICATION_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_ICARUS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_SHIELDING_HELM">
+              <Set Aspect="1880" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_KUSARIGAMA" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1890" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_TONFA_GUNS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_SUPER_NIGHTFALL" Equipped="1" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_ARMOR">
+              <Set Aspect="1867" />
+            </Perk>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_SUPER_PREDATOR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_HELM">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_BLASTER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_PRECISION_RANGED">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_DEATH_RAY" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_MAGIC">
+              <Set Aspect="1881" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_TEC_KNIVES" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_LIFESTEAL_WEAPON">
+              <Set Aspect="1865" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SECTIONAL_SCYTHE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_FIRE_BATONS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1889" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SHOCKER_CLAWS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_WEAPON">
+              <Set Aspect="1876" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_POWER_FISTS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLOODRAGE_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_SUPER_MERC_SUIT" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_SHIELDING_ARMOR">
+              <Set Aspect="1877" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_PROTECTOR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_HELM">
+              <Set Aspect="1850" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_THORNS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_RANGED">
+              <Set Aspect="1848" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_SUPER_MINE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_ENFEEBLE_RANGED">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_SAWMILL" Equipped="1" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_LIFESTEAL_MAGIC">
+              <Set Aspect="10000" />
+            </Perk>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_FIRE_AURA" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_MAGIC">
+              <Set Aspect="1846" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_KNOBSTICKS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_WEAPON">
+              <Set Aspect="1846" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_ELECTRO_HAMMERS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1855" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SUPER_COMPOSITE_SWORD" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_NAVIGATORS_COAT" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REGENERATION_ARMOR">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_FLAYER_CLAWS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1892" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_COMPOSITE_SCYTHE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_CHINESE_SABERS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1897" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="drop_name_sphere" Equipped="0" Count="2" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="0" AcquireType="Upgrade" />
+        <Item Name="MAGIC_ACID_CLOUD" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_WEAKNESS_MAGIC">
+              <Set Aspect="1867" Chance="1" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_WAVE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_MAGIC">
+              <Set Aspect="1887" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_WATER_BALL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade" />
+        <Item Name="MAGIC_LIGHTNING_ARROW" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade" />
+        <Item Name="MAGIC_BOMB" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade" />
+        <Item Name="MAGIC_MASS_BOMB" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_MAGIC">
+              <Set Aspect="1887" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_BEAST_AXES" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_STUN_RANGED">
+              <Set Aspect="1896" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_SUPER_PLUMED" Equipped="1" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_HELM">
+              <Set Aspect="1878" />
+            </Perk>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_HALF-LIFE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_ABSORPTION_BODY_ARMOR">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_SPACE_GOWN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_SHIELDING_ARMOR">
+              <Set Aspect="1895" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_IFRIT" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REGENERATION_HELM">
+              <Set Aspect="1873" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SUPER_HAMMERS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="1892" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_PIT_MASTER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_ARMOR">
+              <Set Aspect="1883" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_SPIKE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_MAGIC_PAIN_RECHARGE_HELM">
+              <Set Aspect="1867" Chance="0.34" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_TAILED_CASQUE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_HELM">
+              <Set Aspect="1884" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_HERMIT_SWORDS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_ENFEEBLE_WEAPON">
+              <Set Aspect="2183.4" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_GLAIVEBOW" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_INTOXICATION_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_COMPOSITE_SPEAR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_FRENZY_WEAPON">
+              <Set Aspect="1889" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_CIRCULAR_SAW" Equipped="1" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_RANGED">
+              <Set Aspect="1888" />
+            </Perk>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_RIFLE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_DADAO" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_TIME_BOMB_WEAPON">
+              <Set Aspect="1886" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_BUTCHER_KNIVES" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="2183.4" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_CYBER_DRAGON_RAY" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_GREEN" Equipped="0" Count="1" UpgradeLevel="5200" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REJUVENATION_ARMOR">
+              <Set Aspect="185" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SUPER_KUSARIGAMA" Equipped="0" Count="1" UpgradeLevel="5200" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="99999" />
+            </Perk>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_C2_Z2_MONK_KATAR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_WEAKNESS_WEAPON">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_C2_Z2_MONK" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_ABSORPTION_BODY_ARMOR">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_C2_Z2_MONK" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REJUVENATION_HELM">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_C2_Z2_MONK_SHURIKEN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLOODRAGE_RANGED">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_C2_Z2_MONK_ROOT_STUN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_INTOXICATION_MAGIC">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_C2_Z3_SENTINEL_SPEAR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_WEAPON">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_C2_Z3_SENTINEL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REGENERATION_ARMOR">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_C2_Z3_SENTINEL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_HELM">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_C2_Z3_SENTINEL_SHURIKEN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_RANGED">
+              <Set Aspect="2000" />
+            </Perk>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_C2_Z3_SENTINEL_DRAGON" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_LIFESTEAL_MAGIC">
+              <Set Aspect="2000" Chance="1" />
+            </Perk>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_C4_Z1_WARLOCK_STAFF" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_C4_Z1_WARLOCK" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_C4_Z1_WARLOCK" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_C4_Z1_WARLOCK_SHURIKEN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_C4_Z1_WARLOCK_DARK_WAVE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_BP_S1_GUARDIAN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_ABSORPTION_BODY_ARMOR">
+              <Set Aspect="99999" />
+            </Perk>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_BP_S1_GUARDIAN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_ABSORPTION_HEAD_HELM">
+              <Set Aspect="99999" />
+            </Perk>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_BP_S1_GUARDIAN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_BP_S1_GUARDIAN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_BP_S1_GUARDIAN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_IND21_KERIS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_IND21_GLAIVEBOW" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_IND21_HOODIE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_IND21_TWILIGHT" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_IND21_BLOOD" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_IND21_TURBAN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_IND21_KUNAI" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SUMMER21_TRIDENT" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SUMMER21_SWORD" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_SUMMER21_LEGIONER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUARDIAN_SET_PROTECTION" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_SUMMER21_SANTA" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_SUMMER21_SANTA" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_SUMMER21_ANCIENT_CHAKRAM" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_RAIDSTARTER_SUPER_SABERS" Count="1" UpgradeLevel="5240" Equipped="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_CHNY22_SPEAR" Count="1" UpgradeLevel="5240" Equipped="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_CHNY22_WEIGHED_KUNAI" Count="1" UpgradeLevel="5240" Equipped="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_CHNY22_WATERBALL" Count="1" UpgradeLevel="5240" Equipped="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_CHNY21_FAN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_CHNY21_BULL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_CHNY21_BULL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_CHNY21_JIAN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_WARLOCK_SET_CURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_CHNY20_TRADITIONAL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5230" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_FRENZY_DEFENSE_HELM">
+              <Set Aspect="1867" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_CHNY20_TRADITIONAL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5230" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_BLEEDING_RANGED">
+              <Set Aspect="1867" />
+            </Perk>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_CHNY20_PANDA" Equipped="0" Count="1" UpgradeLevel="5230" DeliveryTime="-1" DeliveryUpgradeLevel="5230" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_MAGIC_PAIN_RECHARGE_HELM">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_CHNY20_STAFF" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_OVERHEAT_WEAPON">
+              <Set Aspect="1867" />
+            </Perk>
+            <Perk Name="PERK_WARLOCK_SET_COURSE" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_CHNY20_PANDA" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="600" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_ENFEEBLE_WEAPON">
+              <Set Aspect="1997.28" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_CHNY20_HOODIE" Equipped="0" Count="1" UpgradeLevel="5210" DeliveryTime="-1" DeliveryUpgradeLevel="5210" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_REGENERATION_ARMOR">
+              <Set Aspect="1867" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_CHNY20_TRADITIONAL" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_DAMAGE_RETURN_ARMOR">
+              <Set Aspect="1997.46" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_BP_S2_SKANDA" Equipped="0" Count="1" UpgradeLevel="600" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item">
+          <Enchantments>
+            <Perk Name="PERK_SKANDA_SET_KARMA" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_BP_S2_SKANDA" Equipped="0" Count="1" UpgradeLevel="600" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item">
+          <Enchantments>
+            <Perk Name="PERK_SKANDA_SET_KARMA" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_BP_S2_SKANDA" Equipped="0" Count="1" UpgradeLevel="600" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item">
+          <Enchantments>
+            <Perk Name="PERK_SKANDA_SET_KARMA" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_BP_S2_SKANDA" Equipped="0" Count="1" UpgradeLevel="600" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item">
+          <Enchantments>
+            <Perk Name="PERK_SKANDA_SET_KARMA" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_BP_S2_SKANDA" Equipped="0" Count="1" UpgradeLevel="600" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item">
+          <Enchantments>
+            <Perk Name="PERK_SKANDA_SET_KARMA" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_VAL17_MANTLE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_VAL17_WINGS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_VAL17_SAI" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_VAL17_TRIDENT" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_VAL17_FANS" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_VAL17_AXE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_VAL18_HOODIE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_FRENZY_DEFENSE_ARMOR">
+              <Set Aspect="99999" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_VAL18_PANDA" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_FRENZY_DEFENSE_HELM">
+              <Set Aspect="99999" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_VAL18_PANDA" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_FRENZY_WEAPON">
+              <Set Aspect="99999" />
+            </Perk>
+            <Perk Name="PERK_MONK_SET_WHIRL" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_MINI_EVENT_PERNACH" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+        </Item>
+        <Item Name="RANGED_BOAT_FESTIVAL_SUPER_SHURIKEN" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+        </Item>
+        <Item Name="WEAPON_AE21_SPEAR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_AE21_TOMAHAWK" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_AE21_WARRIOR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_AE21_ROACH" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_AE21_SPIRIT_PILLAR" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" DeliveryUpgradeLevel="5240" AcquireType="Upgrade">
+          <Enchantments>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_BP_S3_WIND_MAKER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUST_SET_WIND_MAKER" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_BP_S3_WIND_MAKER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUST_SET_WIND_MAKER" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_BP_S3_WIND_MAKER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUST_SET_WIND_MAKER" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_BP_S3_WIND_MAKER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUST_SET_WIND_MAKER" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_BP_S3_WIND_MAKER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="0" DeliveryUpgradeLevel="5200" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_GUST_SET_WIND_MAKER" />
+          </Enchantments>
+        </Item>
+        <Item Name="ARMOR_BP_S4_SCRIPTWRITER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_DIRECTOR_SET_PLOT_TWIST" />
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_BP_S4_SCRIPTWRITER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_DIRECTOR_SET_PLOT_TWIST" />
+          </Enchantments>
+        </Item>
+        <Item Name="RANGED_BP_S4_SCRIPTWRITER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_DIRECTOR_SET_PLOT_TWIST" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_BP_S4_SCRIPTWRITER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_DIRECTOR_SET_PLOT_TWIST" />
+          </Enchantments>
+        </Item>
+        <Item Name="MAGIC_BP_S4_SCRIPTWRITER" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+            <Perk Name="PERK_DIRECTOR_SET_PLOT_TWIST" />
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_MINI_EVENT_KNIFE" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_MINI_EVENT_STUFF" Equipped="0" Count="1" UpgradeLevel="5240" DeliveryTime="-1" AcquireType="Upgrade" DeliveryUpgradeLevel="5240">
+          <Enchantments>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_FINAL_CHAOS" Equipped="0" Count="1" UpgradeLevel="300" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_OVERHEAT_DEFENSE_HELM">
+              <Set Aspect="90" />
+            </Perk>
+            <Perk Name="PERK_SENTINEL_SET_SUPER_RETURN">
+              <Set Aspect="90" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="Pack_Starter" Equipped="0" Count="1" UpgradeLevel="0" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Item" />
+        <Item Name="WEAPON_STARTER_PACK_TONFA" Equipped="0" Count="1" UpgradeLevel="430" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_FRENZY_WEAPON">
+              <Set Aspect="115" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="HELM_XMAS14_HORNS" Equipped="0" Count="1" UpgradeLevel="430" DeliveryTime="0" DeliveryUpgradeLevel="-1" AcquireType="Upgrade" />
+        <Item Name="WEAPON_NUNCHAKU" Equipped="0" Count="1" UpgradeLevel="500" DeliveryTime="0" DeliveryUpgradeLevel="500" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_OVERHEAT_WEAPON">
+              <Set Aspect="150" Chance="0.3" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_NINJA_SWORD" Equipped="0" Count="1" UpgradeLevel="530" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_PRECISION_WEAPON">
+              <Set Aspect="150" />
+            </Perk>
+          </Enchantments>
+        </Item>
+        <Item Name="WEAPON_SWORD_NY23_PAID_OFFER" Equipped="0" Count="1" UpgradeLevel="530" DeliveryTime="-1" DeliveryUpgradeLevel="-1" AcquireType="Upgrade">
+          <Enchantments>
+            <Perk Name="PERK_ITEM_SPECIAL_PRECISION_WEAPON">
+              <Set Aspect="150" />
+            </Perk>
+          </Enchantments>
+        </Item>
+      </Items>
+      <Battles>
+        <Battle Name="ZONE_2|Tournament|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_2|Challenge|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_3|Tournament|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_3|Challenge|" Locked="1" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_4|Tournament|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_4|Challenge|" Locked="1" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_5|Tournament|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_5|Challenge|" Locked="1" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_6|Tournament|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_6|Challenge|" Locked="1" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_6|FINAL_BATTLE|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_1|BOSS_LYNX_INTERMISSION|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_1|Duel_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_1|Survival_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_1|Tournament_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_6|FINAL_BATTLE_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="1" />
+        <Battle Name="ZONE_2|BOSS_HERMIT_INTERMISSION|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_2|Duel_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_2|Survival_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_1|BOSS_LYNX_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_3|BOSS_BUTCHER_INTERMISSION|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_3|Duel_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_3|Survival_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_4|BOSS_WASP_INTERMISSION|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_4|Duel_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_4|Survival_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_2|BOSS_HERMIT_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="1" />
+        <Battle Name="ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="1" />
+        <Battle Name="ZONE_5|BOSS_HUNTRESS_INTERMISSION|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_5|Duel_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_5|Survival_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_6|BOSS_SAMURAI_INTERMISSION|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_6|Duel_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_6|Survival_INTERMISSION|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_4|BOSS_WASP_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_5|BOSS_HUNTRESS_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_6|BOSS_SAMURAI_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_7|C3_Survival|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_7|C3_Duel|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_7|C3_BOSS_TITAN|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_7|C3_Challenge|" Locked="0" Hidden="1" ReplayCount="0" />
+        <Battle Name="ZONE_7|C3_Tournament|" Locked="0" Hidden="0" ReplayCount="0" />
+        <Battle Name="ZONE_7|Challenge_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="1" RandomRuleSeed="4119931798" RandomGroupSeed="4119931921" />
+        <Battle Name="ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|" Locked="0" Hidden="0" ReplayCount="0" />
+      </Battles>
+      <Currencies ForgeMaterial1="925366820" ForgeMaterial2="979905052" ForgeMaterial3="1000003864" />
+      <Resistances Resistance_2="0" />
+      <Counters>
+        <Counter Name="FirstHits" CurrentValue="289" />
+        <Counter Name="HeadHitRound" CurrentValue="76" />
+        <Counter Name="Unarmed" CurrentValue="2" />
+        <Counter Name="FastRounds" CurrentValue="42" />
+        <Counter Name="BodyguardsWin" CurrentValue="46" />
+        <Counter Name="PerfectRound" CurrentValue="40" />
+        <Counter Name="BlockedRound" CurrentValue="5" />
+        <Counter Name="BodyGuardsWin2" CurrentValue="1" />
+        <Counter Name="BossWin" CurrentValue="12" />
+        <Counter Name="BossNoLose" CurrentValue="10" />
+        <Counter Name="BossWin2" CurrentValue="1" />
+        <Counter Name="Combo3" CurrentValue="356" />
+        <Counter Name="LongRounds" CurrentValue="3" />
+        <Counter Name="BodyGuardsWin3" CurrentValue="1" />
+        <Counter Name="BossWin3" CurrentValue="1" />
+        <Counter Name="Disarm" CurrentValue="5" />
+        <Counter Name="DisarmEclipse" CurrentValue="5" />
+        <Counter Name="Survived3" CurrentValue="13" />
+        <Counter Name="Survived5" CurrentValue="1" />
+        <Counter Name="Survived15" CurrentValue="1" />
+        <Counter Name="SurvivalEclipse4" CurrentValue="2" />
+        <Counter Name="ShockWinEclipse" CurrentValue="3" />
+        <Counter Name="BodyGuardsWin4" CurrentValue="1" />
+        <Counter Name="BarelyAliveRounds" CurrentValue="8" />
+        <Counter Name="BossWin4" CurrentValue="1" />
+        <Counter Name="BodyGuardsWin5" CurrentValue="1" />
+        <Counter Name="BossWin5" CurrentValue="1" />
+        <Counter Name="BodyGuardsWin6" CurrentValue="1" />
+        <Counter Name="StyleCrazy" CurrentValue="14" />
+        <Counter Name="StyleAggressive" CurrentValue="55" />
+        <Counter Name="BossWin6" CurrentValue="1" />
+        <Counter Name="GatesOfShadowsClose" CurrentValue="1" />
+        <Counter Name="Losses" CurrentValue="50" />
+        <Counter Name="LossesEclipse" CurrentValue="45" />
+        <Counter Name="PerfectRoundEclipse" CurrentValue="18" />
+        <Counter Name="Enchantments" CurrentValue="255" />
+        <Counter Name="GatesOfShadows" CurrentValue="1" />
+        <Counter Name="CypherWin" CurrentValue="1" />
+        <Counter Name="TournamentsBeaten" CurrentValue="1" />
+        <Counter Name="HideoutWin" CurrentValue="1" />
+        <Counter Name="HyperionWin" CurrentValue="1" />
+        <Counter Name="KickFights" CurrentValue="2" />
+        <Counter Name="Combo6" CurrentValue="91" />
+        <Counter Name="HardWin" CurrentValue="20" />
+        <Counter Name="ChallangesBeaten" CurrentValue="1" />
+        <Counter Name="AncientWin" CurrentValue="1" />
+        <Counter Name="ImpossibleWin" CurrentValue="7" />
+        <Counter Name="ShroudWin" CurrentValue="1" />
+        <Counter Name="InsaneWin" CurrentValue="16" />
+        <Counter Name="StyleFantastic" CurrentValue="3" />
+        <Counter Name="BarelyAliveRoundsEclipse" CurrentValue="7" />
+        <Counter Name="LongRoundsEclipse" CurrentValue="2" />
+        <Counter Name="MayWin" CurrentValue="1" />
+        <Counter Name="Combo10" CurrentValue="21" />
+        <Counter Name="ShockWin" CurrentValue="1" />
+        <Counter Name="PunchFights" CurrentValue="1" />
+        <Counter Name="SurvivalIncubatorWin" CurrentValue="2" />
+        <Counter Name="TitanWin" CurrentValue="1" />
+        <Counter Name="SurvivalEclipse6" CurrentValue="3" />
+        <Counter Name="SurvivalEclipse5" CurrentValue="1" />
+        <Counter Name="SurvivalEclipse3" CurrentValue="1" />
+        <Counter Name="SurvivalEclipse2" CurrentValue="1" />
+        <Counter Name="SurvivalEclipse1" CurrentValue="1" />
+        <Counter Name="BossRematch2" CurrentValue="1" />
+        <Counter Name="BossRematch3" CurrentValue="1" />
+      </Counters>
+      <Achievements>
+        <Achievement Name="achievement_name_perfect_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Bodyguards_2" ObtainedReward="true" />
+        <Achievement Name="achievement_name_BossNoLose_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Boss_2" ObtainedReward="true" />
+        <Achievement Name="achievement_name_maxcombo_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_longrounds_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_fastrounds_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_headhitrounds_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Bodyguards_3" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Boss_3" ObtainedReward="true" />
+        <Achievement Name="achievement_name_firsthits_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Survivals_Eclipse_4" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Win_After_Shock_Eclipse" ObtainedReward="true" />
+        <Achievement Name="achievement_name_perfect_2" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Bodyguards_4" ObtainedReward="true" />
+        <Achievement Name="achievement_name_barelyalive_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_BossNoLose_2" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Boss_4" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Bodyguards_5" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Boss_5" ObtainedReward="true" />
+        <Achievement Name="achievement_name_fastrounds_2" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Bodyguards_6" ObtainedReward="true" />
+        <Achievement Name="achievement_name_crazy_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_aggresive_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Boss_6" ObtainedReward="true" />
+        <Achievement Name="achievement_name_perfect_3" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_CloseGatesOfShadows" ObtainedReward="true" />
+        <Achievement Name="achievement_name_losses_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_perfect_eclipse_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_GatesOfShadows" ObtainedReward="true" />
+        <Achievement Name="achievement_name_BossNoLose_3" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Cypher" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Tournaments_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Tourn_Hideout" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Hyperion" ObtainedReward="true" />
+        <Achievement Name="achievement_name_kickfights_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_firsthits_2" ObtainedReward="true" />
+        <Achievement Name="achievement_name_maxcombo_2" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Hard" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Challenges_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_blockedrounds_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Ancient" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Impossible" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Shroud" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Insane" ObtainedReward="true" />
+        <Achievement Name="achievement_name_fantastic_1" ObtainedReward="true" />
+        <Achievement Name="achievement_name_headhitrounds_2" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Justice" ObtainedReward="true" />
+        <Achievement Name="achievement_name_maxcombo_3" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Win_After_Shock" ObtainedReward="true" />
+        <Achievement Name="achievement_name_punchfights_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Surv_Eggs" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Titan" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Survivals_Eclipse_6" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Survivals_Eclipse_5" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Survivals_Eclipse_3" ObtainedReward="true" />
+        <Achievement Name="achievement_name_barelyalive_2" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Survivals_Eclipse_2" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Survivals_Eclipse_1" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Boss_Rematch_2" ObtainedReward="true" />
+        <Achievement Name="Achievement_Name_Boss_Rematch_3" ObtainedReward="true" />
+        <Achievement Name="achievement_name_losses_2" ObtainedReward="false" />
+      </Achievements>
+      <RepostAchievements>
+        <RepostAchievement Name="achievement_name_firsthits_1" />
+        <RepostAchievement Name="achievement_name_headhitrounds_1" />
+        <RepostAchievement Name="achievement_name_unarmed_1" />
+        <RepostAchievement Name="achievement_name_fastrounds_1" />
+        <RepostAchievement Name="achievement_name_perfect_1" />
+        <RepostAchievement Name="achievement_name_perfect_2" />
+        <RepostAchievement Name="achievement_name_blockedrounds_1" />
+        <RepostAchievement Name="Achievement_Name_Bodyguards_2" />
+        <RepostAchievement Name="achievement_name_BossNoLose_1" />
+        <RepostAchievement Name="achievement_name_BossNoLose_2" />
+        <RepostAchievement Name="Achievement_Name_Boss_2" />
+        <RepostAchievement Name="achievement_name_maxcombo_1" />
+        <RepostAchievement Name="achievement_name_longrounds_1" />
+        <RepostAchievement Name="achievement_name_longrounds_2" />
+        <RepostAchievement Name="achievement_name_fastrounds_2" />
+        <RepostAchievement Name="achievement_name_headhitrounds_2" />
+        <RepostAchievement Name="Achievement_Name_Bodyguards_3" />
+        <RepostAchievement Name="Achievement_Name_Boss_3" />
+        <RepostAchievement Name="achievement_name_disarm_1" />
+        <RepostAchievement Name="achievement_name_disarm_eclipse_1" />
+        <RepostAchievement Name="achievement_name_firsthits_2" />
+        <RepostAchievement Name="Achievement_Name_Survivals_Eclipse_4" />
+        <RepostAchievement Name="Achievement_Name_Win_After_Shock_Eclipse" />
+        <RepostAchievement Name="achievement_name_perfect_3" />
+        <RepostAchievement Name="Achievement_Name_Bodyguards_4" />
+        <RepostAchievement Name="achievement_name_barelyalive_1" />
+        <RepostAchievement Name="achievement_name_barelyalive_2" />
+        <RepostAchievement Name="achievement_name_BossNoLose_3" />
+        <RepostAchievement Name="Achievement_Name_Boss_4" />
+        <RepostAchievement Name="Achievement_Name_Bodyguards_5" />
+        <RepostAchievement Name="Achievement_Name_Boss_5" />
+        <RepostAchievement Name="achievement_name_fastrounds_3" />
+        <RepostAchievement Name="Achievement_Name_Bodyguards_6" />
+        <RepostAchievement Name="achievement_name_crazy_1" />
+        <RepostAchievement Name="achievement_name_aggresive_1" />
+        <RepostAchievement Name="Achievement_Name_Boss_6" />
+        <RepostAchievement Name="Achievement_Name_CloseGatesOfShadows" />
+        <RepostAchievement Name="achievement_name_losses_1" />
+        <RepostAchievement Name="achievement_name_losses_2" />
+        <RepostAchievement Name="achievement_name_losses_eclipse_1" />
+        <RepostAchievement Name="achievement_name_perfect_eclipse_1" />
+        <RepostAchievement Name="Achievement_Name_GatesOfShadows" />
+        <RepostAchievement Name="Achievement_Name_Cypher" />
+        <RepostAchievement Name="Achievement_Name_Tournaments_1" />
+        <RepostAchievement Name="Achievement_Name_Tournaments_2" />
+        <RepostAchievement Name="Achievement_Name_Tourn_Hideout" />
+        <RepostAchievement Name="Achievement_Name_Hyperion" />
+        <RepostAchievement Name="achievement_name_kickfights_1" />
+        <RepostAchievement Name="achievement_name_kickfights_2" />
+        <RepostAchievement Name="achievement_name_firsthits_3" />
+        <RepostAchievement Name="achievement_name_maxcombo_2" />
+        <RepostAchievement Name="Achievement_Name_Hard" />
+        <RepostAchievement Name="Achievement_Name_Challenges_1" />
+        <RepostAchievement Name="Achievement_Name_Challenges_2" />
+        <RepostAchievement Name="achievement_name_blockedrounds_2" />
+        <RepostAchievement Name="Achievement_Name_Ancient" />
+        <RepostAchievement Name="Achievement_Name_Impossible" />
+        <RepostAchievement Name="Achievement_Name_Shroud" />
+        <RepostAchievement Name="Achievement_Name_Insane" />
+        <RepostAchievement Name="achievement_name_fantastic_1" />
+        <RepostAchievement Name="achievement_name_headhitrounds_3" />
+        <RepostAchievement Name="achievement_name_barelyalive_eclipse_1" />
+        <RepostAchievement Name="achievement_name_longrounds_eclipse_1" />
+        <RepostAchievement Name="Achievement_Name_Justice" />
+        <RepostAchievement Name="achievement_name_maxcombo_3" />
+        <RepostAchievement Name="Achievement_Name_Win_After_Shock" />
+        <RepostAchievement Name="achievement_name_punchfights_1" />
+        <RepostAchievement Name="achievement_name_punchfights_2" />
+        <RepostAchievement Name="Achievement_Name_Surv_Eggs" />
+        <RepostAchievement Name="Achievement_Name_Titan" />
+        <RepostAchievement Name="Achievement_Name_Survivals_Eclipse_6" />
+        <RepostAchievement Name="Achievement_Name_Survivals_Eclipse_5" />
+        <RepostAchievement Name="Achievement_Name_Survivals_Eclipse_3" />
+        <RepostAchievement Name="achievement_name_barelyalive_3" />
+        <RepostAchievement Name="Achievement_Name_Survivals_Eclipse_2" />
+        <RepostAchievement Name="Achievement_Name_Survivals_Eclipse_1" />
+        <RepostAchievement Name="Achievement_Name_Boss_Rematch_2" />
+        <RepostAchievement Name="Achievement_Name_Boss_Rematch_3" />
+        <RepostAchievement Name="achievement_name_losses_3" />
+      </RepostAchievements>
+      <ActiveLotteries />
+      <Timers>
+        <Timer Name="OfferTimer_DailyOffer_9_6" EndTime="1776327998" />
+      </Timers>
+      <MapButtons>
+        <Button Name="DailyOffer_9_6" Image="DailyOffer_Sales_sale" Type="Image" ImagePath="Textures/buttons/map/" Timer="OfferTimer_DailyOffer_9_6" ShowType="Story" Item="DailyOffer_9_6" />
+        <Button Name="EclipseModeOff" Image="UI/Atlases/MiscSprites.eclipse" Type="Image" X="-876" Y="432" AnchorMinX="1" AnchorMinY="0.5" AnchorMaxX="1" AnchorMaxY="0.5" PivotX="0.5" PivotY="0.5" ImagePath="Textures/buttons/map/" Timer="0" ShowType="Story" Control="Y" />
+        <Button Name="LocalDaily" Image="UI/Atlases/RaidMap.fire" Type="Image" X="-876" Y="245" AnchorMinX="1" AnchorMinY="0.5" AnchorMaxX="1" AnchorMaxY="0.5" PivotX="0.5" PivotY="0.5" ImagePath="Textures/buttons/map/" Timer="0" ShowType="Story" ImageScale="1.1" />
+      </MapButtons>
+      <Payments>
+        <Completed>
+          <Payment Store="GooglePlay" Id="ahlamlkfokidldkjdbbonbjf.AO-J1OwRN5qq0wgKNgm8zWtoZ6B2AvVMOKHhmV45jVWSvzcOlUAAhSzRZkD6ixkK_OCcK39MMDpiTe7PXU0cCGOhuPxY_ryDYnMcGFeU6OiA6ufjLw9tpgg" ProductId="com.nekki.shadowfight.starterpack" Receipt="{&quot;orderId&quot;:&quot;GPA.3315-8778-0619-48971&quot;,&quot;packageName&quot;:&quot;com.nekki.shadowfight&quot;,&quot;productId&quot;:&quot;com.nekki.shadowfight.starterpack&quot;,&quot;purchaseTime&quot;:1668451078877,&quot;purchaseState&quot;:0,&quot;purchaseToken&quot;:&quot;ahlamlkfokidldkjdbbonbjf.AO-J1OwRN5qq0wgKNgm8zWtoZ6B2AvVMOKHhmV45jVWSvzcOlUAAhSzRZkD6ixkK_OCcK39MMDpiTe7PXU0cCGOhuPxY_ryDYnMcGFeU6OiA6ufjLw9tpgg&quot;,&quot;quantity&quot;:1,&quot;acknowledged&quot;:false}" Verified="1" Signature="Ez2CXCrWXFsg8t+XWy9y8YhvgMCTDLpgTh3qaK6T83Cw0f05vNqFMFXby+0KSSuKL0WPm1m/jBo8u/Tl2iz8ojvgEpLAQWbMMBO9ACw3qNIodg3EfjJEuRET5Q+vOpqfqfvxg4/5LPG+7+lBBeC71uGYWi+z0S5TiV12uR4LwvkrK29d5EFQlkxYAAZlzCe45ItRPLjxrfqgUtv6Cqw4jJ4wGpFLbXxp6uycnIctOq31oNPb6ms3UUGReDVmP4APjwRiWRhBEViIDmXP78DRRrpCCTFygJKGst4ACdsP3cvt2mZweo1S16KnEKniRasHFNaE9G5jG4AJ9BeEdEcFtg==" Date="1668451078" PaymentActionCompleted="1" />
+        </Completed>
+        <MetadataCache>
+          <Product Id="com.nekki.shadowfight.zone4_cyber_dragon" Price="11.61" PriceString="11,61 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_2" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_3" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_4" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_5" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_6" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_7" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_8" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_9" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_10" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_11" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_12" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_13" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_14" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_15" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_16" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_17" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_18" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_19" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_20" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.anniversary10_th_21" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_2024_th_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_2024_th_2" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_2024_th_3" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_2024_th_4" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_2024_th_5" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.chny24_pack_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.mid_february24_offer_1" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.mid_february24_offer_2" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.8_march24_offer" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.fungus24_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.hunger24_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.black_friday23_1" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.black_friday23_2" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.black_friday23_3" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.black_friday23_4" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.black_friday23_5" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.black_friday23_6" Price="6.96" PriceString="6,96 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.black_friday23_7" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.india24_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.india24_2" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.india24_3" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_2" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_3" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_3" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_15_1" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_4" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_5" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_16" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_6" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_6" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_8" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_13" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_12" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_15_8" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_7" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_31" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_32" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_1" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_29" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_14" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_52" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_11" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_15_2" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_10" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_11" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_12" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_2" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_18" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_19" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_40" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_41" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_13" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_15_7" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_42" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_64" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_26" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_9" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_22" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_23" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_37" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_4" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_33" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_34" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_35" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_14" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_15_5" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_9" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_20" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_17" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_10" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_25" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_30" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_36" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_7" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_15_3" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_15" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_24" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_16" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_21" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_38" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_5" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_15_4" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_39" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_3_47" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_8" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_15_6" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.daily_offer_9_15" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.fall24_pack_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.hw24_pack_offer" Price="10.45" PriceString="10,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_2" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_3" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_4" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_5" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_6" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_7" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_8" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_9" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_10" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_11" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_12" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_13" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_14" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_15" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_16" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_17" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_18" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_19" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_20" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_21" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_22" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_23" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_24" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_25" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_26" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_27" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_28" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_29" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_30" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_31" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_32" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_33" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_34" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_35" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_36" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_37" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.summer_fest_helm" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.summer_fest_knuckles" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.summer_fest_armor" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_38" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_39" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_40" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_41" Price="2.99" PriceString="2,99 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_42" Price="3.53" PriceString="3,53 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_43" Price="3.45" PriceString="3,45 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_44" Price="3.46" PriceString="3,46 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_45" Price="3.43" PriceString="3,43 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_46" Price="3.43" PriceString="3,43 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weekly_offer_47" Price="3.42" PriceString="3,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_25_offer_1" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_25_offer_2" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_25_offer_3" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_25_offer_4" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.new_year_25_offer_5" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack1_30" Price="2.31" PriceString="2,31 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack2_30" Price="8.12" PriceString="8,12 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack4_30" Price="16.26" PriceString="16,26 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack3_30" Price="40.66" PriceString="40,66 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack2" Price="11.61" PriceString="11,61 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack4" Price="23.23" PriceString="23,23 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack3" Price="58.09" PriceString="58,09 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack1_s" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack2_s" Price="11.61" PriceString="11,61 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack4_s" Price="23.23" PriceString="23,23 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.gemspack3_s" Price="58.09" PriceString="58,09 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.coinspack1" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.coinspack2" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.coinspack3" Price="23.23" PriceString="23,23 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepack2" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepack3" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepack4" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepack5" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepack6" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepackim" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepack7_1" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepack7_2" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.forgepack7_3" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.starterpack" Price="1.15" PriceString="1,15 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.starterpack_super" Price="11.61" PriceString="11,61 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.starterpack_super_zone2" Price="11.61" PriceString="11,61 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.starterpack_super_zone3" Price="11.61" PriceString="11,61 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.starterpack_super_zone4" Price="12.77" PriceString="12,77 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.starterpack_super_zone5" Price="12.77" PriceString="12,77 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.starterpack_super_zone6" Price="12.77" PriceString="12,77 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.premium_pack_zoneraid4" Price="17.42" PriceString="17,42 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.event_pack_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weapon_offer_zone1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weapon_offer_zone2" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weapon_offer_zone3" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weapon_offer_zone4" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weapon_offer_zone5" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.weapon_offer_zone6" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.raid_beginner_pack" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.ny21_pack_offer" Price="2.31" PriceString="2,31 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.chny21_pack_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.ie21_pack_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.ae21_pack_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.summer21_pack_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.chny22_pack_offer" Price="4.64" PriceString="4,64 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.boat_festival_22_pack_offer" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.unlimitedenergy_sale" Price="23.23" PriceString="23,23 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.sphere2_offer_3_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.sphere3_offer_5_1" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.potions_offer_5_1" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.event_coins_offer_3_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.keys_offer_3_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.event_consumables_offer_5_1" Price="5.8" PriceString="5,80 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.keys_event_offer_3_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.bp_premium_3_1" Price="3.47" PriceString="3,47 US$" CurrencyCode="USD" />
+          <Product Id="com.nekki.shadowfight.event_keys_consumables_offer" Price="2.31" PriceString="2,31 US$" CurrencyCode="USD" />
+        </MetadataCache>
+      </Payments>
+      <Advertising>
+        <Counter ID="SurvivalRestart" CounterCurrent="100000" Counter="3" Timer="1776120274" />
+      </Advertising>
+      <Offers>
+        <Offer Name="DailyOffer_3_16" State="End" StartCount="1" />
+        <Offer Name="DailyOffer_3_4" State="End" StartCount="1" />
+        <Offer Name="DailyOffer_3_5" State="End" StartCount="1" />
+        <Offer Name="DailyOffer_9_6" State="Active" StartCount="1" />
+        <Offer Name="WeeklyOffer_43" State="End" StartCount="1" />
+      </Offers>
+      <LocalDaily ResetTimer="1776308400">
+        <Data Id="1" Count="3" Claimed="False" />
+        <Data Id="2" Count="5" Claimed="False" />
+        <Data Id="3" Count="2" Claimed="False" />
+      </LocalDaily>
+      <Quests>
+        <Variables>
+          <Variable Name="RaidTutorialCompleted" Value="1" />
+          <Variable Name="EventStart" Value="1776150000" />
+          <Variable Name="EventEnd" Value="1776902400" />
+          <Variable Name="EventIndex" Value="260414" />
+          <Variable Name="MiniEventGift" Value="EventGift260414" />
+          <Variable Name="MiniEventStart" Value="1766444400" />
+          <Variable Name="MiniEventEnd" Value=" 1766444400" />
+          <Variable Name="MiniEventIndex" Value="260331" />
+          <Variable Name="OfferDisenabled" Value="1" />
+          <Variable Name="DailyOffersEnabled" Value="1" />
+          <Variable Name="NotEnoughCurrencyColor" Value="#9b1c07" />
+          <Variable Name="AutoShowRaidDailyWindow" Value="1" />
+          <Variable Name="SurvivalRestartLimitPerFight" Value="1" />
+          <Variable Name="SurvivalRestartTimerValue" Value="5" />
+          <Variable Name="JuniorLotteryTime" Value="86400" />
+          <Variable Name="EventOfferCD" Value="86400" />
+          <Variable Name="EventOffer1_Start" Value="1737180000" />
+          <Variable Name="EventOffer1_End" Value="1748266400" />
+          <Variable Name="EventOffer2_Start" Value="1735376400" />
+          <Variable Name="EventOffer2_End" Value="1735498800" />
+          <Variable Name="EventOfferKeysConsumables_Start" Value="1744448400" />
+          <Variable Name="EventOfferKeysConsumables_End" Value="1744588500" />
+          <Variable Name="EventOffer3_Start" Value="1737266400" />
+          <Variable Name="EventOffer3_End" Value="1737352800" />
+          <Variable Name="WeeklyOffer_24_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_24_Start" Value="1746435600" />
+          <Variable Name="WeeklyOffer_24_End" Value="1747007700" />
+          <Variable Name="WeeklyOffer_25_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_25_Start" Value="1747040400" />
+          <Variable Name="WeeklyOffer_25_End" Value="1747612500" />
+          <Variable Name="WeeklyOffer_26_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_26_Start" Value="1747645200" />
+          <Variable Name="WeeklyOffer_26_End" Value="1748217300" />
+          <Variable Name="WeeklyOffer_27_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_27_Start" Value="1748250000" />
+          <Variable Name="WeeklyOffer_27_End" Value="1748822100" />
+          <Variable Name="WeeklyOffer_28_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_28_Start" Value="1748854800" />
+          <Variable Name="WeeklyOffer_28_End" Value="1749426900" />
+          <Variable Name="WeeklyOffer_29_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_29_Start" Value="1749459600" />
+          <Variable Name="WeeklyOffer_29_End" Value="1750031700" />
+          <Variable Name="WeeklyOffer_30_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_30_Start" Value="1750064400" />
+          <Variable Name="WeeklyOffer_30_End" Value="1750636500" />
+          <Variable Name="WeeklyOffer_31_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_31_Start" Value="1750669200" />
+          <Variable Name="WeeklyOffer_31_End" Value="1751241300" />
+          <Variable Name="WeeklyOffer_32_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_32_Start" Value="1751274000" />
+          <Variable Name="WeeklyOffer_32_End" Value="1751846100" />
+          <Variable Name="WeeklyOffer_33_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_33_Start" Value="1751878800" />
+          <Variable Name="WeeklyOffer_33_End" Value="1752450900" />
+          <Variable Name="WeeklyOffer_34_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_34_Start" Value="1752483600" />
+          <Variable Name="WeeklyOffer_34_End" Value="1753055700" />
+          <Variable Name="WeeklyOffer_35_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_35_Start" Value="1753088400" />
+          <Variable Name="WeeklyOffer_35_End" Value="1753660500" />
+          <Variable Name="WeeklyOffer_36_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_36_Start" Value="1753693200" />
+          <Variable Name="WeeklyOffer_36_End" Value="1754265300" />
+          <Variable Name="WeeklyOffer_37_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_37_Start" Value="1754298000" />
+          <Variable Name="WeeklyOffer_37_End" Value="1754870100" />
+          <Variable Name="WeeklyOffer_summerfest25_1_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_summerfest25_1_Start" Value="1754902800" />
+          <Variable Name="WeeklyOffer_summerfest25_1_End" Value="1755474900" />
+          <Variable Name="WeeklyOffer_summerfest25_2_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_summerfest25_2_Start" Value="1755507600" />
+          <Variable Name="WeeklyOffer_summerfest25_2_End" Value="1756079700" />
+          <Variable Name="WeeklyOffer_summerfest25_3_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_summerfest25_3_Start" Value="1756112400" />
+          <Variable Name="WeeklyOffer_summerfest25_3_End" Value="1756684500" />
+          <Variable Name="WeeklyOffer_38_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_38_Start" Value="1757898000" />
+          <Variable Name="WeeklyOffer_38_End" Value="1758495600" />
+          <Variable Name="WeeklyOffer_39_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_39_Start" Value="1760922000" />
+          <Variable Name="WeeklyOffer_39_End" Value="1761522900" />
+          <Variable Name="WeeklyOffer_40_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_40_Start" Value="1761782460" />
+          <Variable Name="WeeklyOffer_40_End" Value="1762387140" />
+          <Variable Name="WeeklyOffer_41_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_41_Start" Value="1766534460" />
+          <Variable Name="WeeklyOffer_41_End" Value="1767139140" />
+          <Variable Name="WeeklyOffer_42_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_42_Start" Value="1771981200" />
+          <Variable Name="WeeklyOffer_42_End" Value="1772582100" />
+          <Variable Name="WeeklyOffer_43_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_43_Start" Value="1776038400" />
+          <Variable Name="WeeklyOffer_43_End" Value="1776643200" />
+          <Variable Name="WeeklyOffer_44_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_44_Start" Value="1777248000" />
+          <Variable Name="WeeklyOffer_44_End" Value="1777852800" />
+          <Variable Name="WeeklyOffer_45_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_45_Start" Value="1778457600" />
+          <Variable Name="WeeklyOffer_45_End" Value="1779062400" />
+          <Variable Name="WeeklyOffer_46_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_46_Start" Value="1779667200" />
+          <Variable Name="WeeklyOffer_46_End" Value="1780272000" />
+          <Variable Name="WeeklyOffer_47_Enabled" Value="1" />
+          <Variable Name="WeeklyOffer_47_Start" Value="1780876800" />
+          <Variable Name="WeeklyOffer_47_End" Value="1781481600" />
+          <Variable Name="FreeReminderShown" Value="0" />
+          <Variable Name="UpgradeToLevelReminderShown" Value="0" />
+          <Variable Name="LowFpsWarningShown" Value="0" />
+          <Variable Name="ScriptsResumed" Value="1" />
+          <Variable Name="GDPROnStartAccepted" Value="1" />
+          <Variable Name="lang_FirstLaunch_Shown" Value="1" />
+          <Variable Name="TimeSet" Value="1" />
+          <Variable Name="LastRatingOfferTime" Value="0" />
+          <Variable Name="SurvivalsInARowCount" Value="0" />
+          <Variable Name="BestAcquiredWeaponLevel" Value="5240" />
+          <Variable Name="Ambush1400" Value="1" />
+          <Variable Name="globZoneToCheck" Value="ZONE_7" />
+          <Variable Name="CurrentZone" Value="ZONE_7" />
+          <Variable Name="Avatar_Notification" Value="character_may_1_small" />
+          <Variable Name="Avatar_Assistant_1" Value="character_may_1" />
+          <Variable Name="Avatar_Assistant_2" Value="character_may_2" />
+          <Variable Name="Avatar_Assistant_3" Value="character_may_3" />
+          <Variable Name="Avatar_Assistant_4" Value="character_may_4" />
+          <Variable Name="Avatar_Assistant_5" Value="character_may_5" />
+          <Variable Name="Avatar_Assistant_6" Value="character_sensei" />
+          <Variable Name="Title_Assistant" Value="characterMay" />
+          <Variable Name="Title_Assistant_2" Value="characterSensei" />
+          <Variable Name="promo_FirstPayment_Image" Value="pile_coins_platinum" />
+          <Variable Name="promo_Multiplier" Value="1.3" />
+          <Variable Name="NoDiscountsControlGroupRoll" Value="17" />
+          <Variable Name="ChallengeUnlockCount" Value="0" />
+          <Variable Name="DuelUnlockCount" Value="0" />
+          <Variable Name="StrangerTriggerLevel" Value="40" />
+          <Variable Name="ShowPostTutorDialog" Value="1" />
+          <Variable Name="promo_FirstPayment_Flag" Value="0" />
+          <Variable Name="SurvivalsInAZoneCount" Value="20" />
+          <Variable Name="TournamentsLeftReminderFlag" Value="0" />
+          <Variable Name="ChallengesLeftReminderFlag" Value="0" />
+          <Variable Name="RangedAvailableTag" Value="1" />
+          <Variable Name="FirstSuperItemFlag" Value="1" />
+          <Variable Name="BestAcquiredHelmLevel" Value="5240" />
+          <Variable Name="BestAcquiredRangedLevel" Value="5240" />
+          <Variable Name="BestAcquiredArmorLevel" Value="5240" />
+          <Variable Name="BestArmor" Value="ARMOR_PIT_MASTER" />
+          <Variable Name="ForgeEnabled" Value="2" />
+          <Variable Name="Zone2Guard2Greetings" Value="1" />
+          <Variable Name="CurrentDuel" Value="ZONE_6|Duel_INTERMISSION|1" />
+          <Variable Name="DoNotShowDuelNotify" Value="1" />
+          <Variable Name="EclipseModeTutorialFight" Value="ZONE_1|Survival|" />
+          <Variable Name="EclipseModeEnabled" Value="1" />
+          <Variable Name="RatingTurnedOff" Value="1" />
+          <Variable Name="ShowUpgrades" Value="1" />
+          <Variable Name="CashbackNotification" Value="1" />
+          <Variable Name="GoToRaidsNotify" Value="7" />
+          <Variable Name="OfferLossCounter" Value="0" />
+          <Variable Name="Zone2Guard3Greetings" Value="1" />
+          <Variable Name="Zone2Guard4Greetings" Value="1" />
+          <Variable Name="Zone2Guard5Greetings" Value="1" />
+          <Variable Name="Zone2HermitGreetings" Value="1" />
+          <Variable Name="ShopDownloadOffer" Value="0" />
+          <Variable Name="BestAcquiredMagicLevel" Value="5240" />
+          <Variable Name="Zone3Guard1Greetings" Value="1" />
+          <Variable Name="Zone3Guard2Greetings" Value="1" />
+          <Variable Name="DuelRunning" Value="0" />
+          <Variable Name="Zone3Guard3Greetings" Value="1" />
+          <Variable Name="Zone3Guard4Greetings" Value="1" />
+          <Variable Name="Zone3Guard5Greetings" Value="1" />
+          <Variable Name="Zone3ButcherGreetings" Value="1" />
+          <Variable Name="Zone4Guard1Greetings" Value="1" />
+          <Variable Name="Zone4Guard2Greetings" Value="1" />
+          <Variable Name="EclipseModeTutorialPart2" Value="1" />
+          <Variable Name="Zone4Guard3Greetings" Value="1" />
+          <Variable Name="Zone4Guard4Greetings" Value="1" />
+          <Variable Name="Zone4Guard5Greetings" Value="1" />
+          <Variable Name="Zone4waspGreetings" Value="1" />
+          <Variable Name="Zone5Guard1Greetings" Value="1" />
+          <Variable Name="Zone5Guard2Greetings" Value="1" />
+          <Variable Name="Zone5Guard3Greetings" Value="1" />
+          <Variable Name="Zone5Guard4Greetings" Value="1" />
+          <Variable Name="Zone5Guard5Greetings" Value="1" />
+          <Variable Name="Zone5widowGreetings" Value="1" />
+          <Variable Name="Zone6StartDialog" Value="1" />
+          <Variable Name="Zone6Guard1Greetings" Value="1" />
+          <Variable Name="Zone6Guard2Greetings" Value="1" />
+          <Variable Name="Zone6Guard3Greetings" Value="1" />
+          <Variable Name="Zone6Guard4Greetings" Value="1" />
+          <Variable Name="ShogunGreetings" Value="1" />
+          <Variable Name="FinalBattleGreetings" Value="1" />
+          <Variable Name="ImLynxGreetings" Value="1" />
+          <Variable Name="EclipseModeReplayTutorialBattle" Value="0" />
+          <Variable Name="EclipseModeReplayTutorial" Value="1" />
+          <Variable Name="EasyFightCount" Value="8" />
+          <Variable Name="LastBattleLost" Value="1" />
+          <Variable Name="ImHermitGreetings" Value="1" />
+          <Variable Name="ImButcherGreetings" Value="1" />
+          <Variable Name="DiscountResult" Value="1" />
+          <Variable Name="DiscountStore" Value="1" />
+          <Variable Name="RandomDiscount1Offer" Value="2" />
+          <Variable Name="ImWaspGreetings" Value="1" />
+          <Variable Name="ForgeNotifiedSimple" Value="1" />
+          <Variable Name="ForgeNotifiedMedium" Value="1" />
+          <Variable Name="ForgeNotifiedComplex" Value="1" />
+          <Variable Name="ImWidowGreetings" Value="1" />
+          <Variable Name="ImShogunGreetings" Value="1" />
+          <Variable Name="TitanLockedHidden" Value="1" />
+          <Variable Name="Shroud_Loss" Value="1" />
+          <Variable Name="Zone7_Denomination" Value="1" />
+          <Variable Name="Zone7_Tournament_Enter" Value="1" />
+          <Variable Name="Zone7_Cypher_Lecture1" Value="1" />
+          <Variable Name="Zone7CypherChallenges" Value="1" />
+          <Variable Name="Zone7CypherGreetings" Value="1" />
+          <Variable Name="Zone7_Cypher_beaten" Value="1" />
+          <Variable Name="Zone7HyperionGreetings" Value="1" />
+          <Variable Name="Zone7_Hyperion_beaten" Value="1" />
+          <Variable Name="Zone7_Shroud_Ambush" Value="1" />
+          <Variable Name="Zone7_Chapter2_Challenge_Enter" Value="1" />
+          <Variable Name="CurrentChallenge" Value="ZONE_2|Challenge|1" />
+          <Variable Name="ChallengeDenied" Value="0" />
+          <Variable Name="Title_Announcer" Value="characterCypher" />
+          <Variable Name="Avatar_Announcer" Value="character_cypher" />
+          <Variable Name="AnnouncerPrefix" Value="FULL_DESCRIPTION_" />
+          <Variable Name="ChallengeRunning" Value="0" />
+          <Variable Name="Zone7AncientChallenges" Value="1" />
+          <Variable Name="Zone7_Ancient_beaten" Value="1" />
+          <Variable Name="Zone7_Tournament_beaten" Value="1" />
+          <Variable Name="Zone7_Shroud2_beaten" Value="1" />
+          <Variable Name="Zone7_Chapter3_greetings" Value="1" />
+          <Variable Name="Zone7_C3_UnlockTournamentFightEnd" Value="1" />
+          <Variable Name="Zone7C3LastChallenge" Value="1" />
+          <Variable Name="Zone7_C3_Challenge_beaten" Value="1" />
+          <Variable Name="Zone7Guard1Greetings" Value="1" />
+          <Variable Name="Zone7Guard2Greetings" Value="1" />
+          <Variable Name="Zone7Guard4Greetings" Value="1" />
+          <Variable Name="Zone7Guard5Greetings" Value="1" />
+          <Variable Name="ForgeMaterialPackName" Value="Pile_ForgeMaterial_7_3" />
+          <Variable Name="OfferColldown" Value="0" />
+          <Variable Name="AncientSaveFromLoss" Value="1" />
+          <Variable Name="Zone7TournamentGreetings" Value="1" />
+          <Variable Name="Zone7TitanDefeated_assistant" Value="1" />
+          <Variable Name="HumanAvatarSet" Value="1" />
+          <Variable Name="Zone7TitanDefeated_NotInEclipseMode_StateReActivate" Value="1" />
+          <Variable Name="Zone7TitanDefeated_NotInEclipseMode_State" Value="1" />
+          <Variable Name="ShowVideoError" Value="0" />
+          <Variable Name="EventGift" Value="EventGift260414" />
+          <Variable Name="WeaponOfferZone2_CheckFight" Value="0" />
+          <Variable Name="ZONE_2_BOSS_weapon_drop" Value="1" />
+          <Variable Name="WeaponOfferZone3_CheckFight" Value="0" />
+          <Variable Name="ZONE_3_BOSS_weapon_drop" Value="1" />
+          <Variable Name="DiscipleFlag" Value="2" />
+        </Variables>
+        <Quests>
+          <Quest Name="ShowAd" FileName="quest_extensions/advertising.xml">
+            <QuestParameters ScreenIndex="5" ChekPointIndex="0">
+              <FightResult Name="Loss" />
+              <RaidResult Name="" />
+              <Fight Name="ZONE_7|C3_FightWithMay_ECLIPSEMODE|1" />
+              <LevelUp Value="0" />
+              <PowerAmount Value="0" />
+              <FightAvgFPS Value="0" />
+            </QuestParameters>
+          </Quest>
+        </Quests>
+      </Quests>
+      <Fights>
+        <Fight ID="-1" IDS="ZONE_1|Duel|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="751752192" RandomRuleSeed="1154804224" />
+        <Fight ID="-1" IDS="ZONE_1|Duel_INTERMISSION|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="1606599552" RandomRuleSeed="623174784" />
+        <Fight ID="-1" IDS="ZONE_2|Duel|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="1929704576" RandomRuleSeed="1766811520" />
+        <Fight ID="-1" IDS="ZONE_2|Duel_INTERMISSION|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="1676327808" RandomRuleSeed="1926614272" />
+        <Fight ID="-1" IDS="ZONE_3|Duel|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="52" RandomGroupSeed="1359606912" RandomRuleSeed="515755168" />
+        <Fight ID="-1" IDS="ZONE_3|Duel_INTERMISSION|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="808496000" RandomRuleSeed="593154944" />
+        <Fight ID="-1" IDS="ZONE_4|Duel|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="1682711936" RandomRuleSeed="1659391872" />
+        <Fight ID="-1" IDS="ZONE_4|Duel_INTERMISSION|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="2024803712" RandomRuleSeed="1984000896" />
+        <Fight ID="-1" IDS="ZONE_5|Duel|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="1708082816" RandomRuleSeed="573141760" />
+        <Fight ID="-1" IDS="ZONE_5|Duel_INTERMISSION|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="1689096064" RandomRuleSeed="1392169344" />
+        <Fight ID="-1" IDS="ZONE_6|Duel|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="0" RandomGroupSeed="1885678464" RandomRuleSeed="1559325696" />
+        <Fight ID="-1" IDS="ZONE_6|Duel_INTERMISSION|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="52" RandomGroupSeed="1613539968" RandomRuleSeed="813992704" />
+        <Fight ID="-1" IDS="ZONE_7|Duel|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="52" RandomGroupSeed="1784360960" RandomRuleSeed="1626718848" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Duel|1" CompletedCount="1" LossCount="1" EclipseCompletedCount="1" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776253874" RandomizeTimeLeft="1776253874" Level="52" RandomGroupSeed="1233250048" RandomRuleSeed="1704118656" />
+        <Fight ID="-1" IDS="Punchbag|Training|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="0" RandomizeTimeLeft="0" Level="0" />
+        <Fight ID="-1" IDS="Punchbag|Bosses|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1659188695" RandomizeTimeLeft="0" Level="1" />
+        <Fight ID="-1" IDS="ZONE_1|BOSS_LYNX|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1659188853" RandomizeTimeLeft="0" Level="1" />
+        <Fight ID="-1" IDS="ZONE_1|BOSS_LYNX|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1659190313" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_1|BOSS_LYNX|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1659190384" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450072" RandomizeTimeLeft="0" Level="1" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450191" RandomizeTimeLeft="0" Level="2" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450298" RandomizeTimeLeft="0" Level="2" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450429" RandomizeTimeLeft="0" Level="3" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450629" RandomizeTimeLeft="0" Level="3" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450696" RandomizeTimeLeft="0" Level="3" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|7" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450791" RandomizeTimeLeft="0" Level="3" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|8" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450859" RandomizeTimeLeft="0" Level="4" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|9" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668450930" RandomizeTimeLeft="0" Level="4" />
+        <Fight ID="-1" IDS="Punchbag|Training|2" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="0" RandomizeTimeLeft="0" Level="0" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|10" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451196" RandomizeTimeLeft="0" Level="4" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|11" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451267" RandomizeTimeLeft="0" Level="4" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|12" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451307" RandomizeTimeLeft="0" Level="4" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|13" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451350" RandomizeTimeLeft="0" Level="4" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|14" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451396" RandomizeTimeLeft="0" Level="4" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|15" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451442" RandomizeTimeLeft="0" Level="4" />
+        <Fight ID="-1" IDS="ZONE_1|Stranger|lvl5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451497" RandomizeTimeLeft="0" Level="5" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|16" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451553" RandomizeTimeLeft="0" Level="5" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|17" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451597" RandomizeTimeLeft="0" Level="5" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|18" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451639" RandomizeTimeLeft="0" Level="5" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|19" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451678" RandomizeTimeLeft="0" Level="5" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|20" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451721" RandomizeTimeLeft="0" Level="5" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|21" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451763" RandomizeTimeLeft="0" Level="5" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|22" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451806" RandomizeTimeLeft="0" Level="5" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|23" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451863" RandomizeTimeLeft="0" Level="6" />
+        <Fight ID="-1" IDS="ZONE_1|Tournament|24" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451903" RandomizeTimeLeft="0" Level="6" />
+        <Fight ID="-1" IDS="ZONE_1|Survival|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668451943" RandomizeTimeLeft="0" Level="6" />
+        <Fight ID="-1" IDS="ZONE_1|BOSS_LYNX|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668452225" RandomizeTimeLeft="0" Level="6" />
+        <Fight ID="-1" IDS="ZONE_1|BOSS_LYNX|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668452314" RandomizeTimeLeft="0" Level="6" />
+        <Fight ID="-1" IDS="ZONE_1|BOSS_LYNX|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668452437" RandomizeTimeLeft="0" Level="6" />
+        <Fight ID="-1" IDS="ZONE_2|Tournament|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668452691" RandomizeTimeLeft="0" Level="7" />
+        <Fight ID="-1" IDS="ZONE_2|Tournament|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668452734" RandomizeTimeLeft="0" Level="7" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668452810" RandomizeTimeLeft="0" Level="7" />
+        <Fight ID="-1" IDS="ZONE_2|Tournament|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668452888" RandomizeTimeLeft="0" Level="8" />
+        <Fight ID="-1" IDS="ZONE_2|Tournament|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668452961" RandomizeTimeLeft="0" Level="8" />
+        <Fight ID="-1" IDS="ZONE_2|Tournament|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668453009" RandomizeTimeLeft="0" Level="8" />
+        <Fight ID="-1" IDS="ZONE_2|Tournament|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668453051" RandomizeTimeLeft="0" Level="8" />
+        <Fight ID="-1" IDS="ZONE_2|Tournament|7" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1668804794" RandomizeTimeLeft="0" Level="0" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776061563" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776061720" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776061817" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776061908" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776062038" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776062301" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776091306" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776091554" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776091670" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776091818" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776091918" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|BOSS_WASP|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776092103" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|BOSS_WASP|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776092232" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|Survival|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776092358" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|BOSS_WASP|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776092705" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|BOSS_WASP|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776092863" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|BOSS_WASP|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776093078" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|BOSS_WASP|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776093166" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_5|BOSS_HUNTRESS|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776093551" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_5|BOSS_HUNTRESS|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776093670" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_5|BOSS_HUNTRESS|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776093781" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_5|BOSS_HUNTRESS|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776093928" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_5|BOSS_HUNTRESS|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776094020" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_5|BOSS_HUNTRESS|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776094198" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|BOSS_SAMURAI|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776094368" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|BOSS_SAMURAI|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776094453" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|BOSS_SAMURAI|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776094584" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|BOSS_SAMURAI|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776094690" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|BOSS_SAMURAI|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776094943" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|QuestBattle|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776094774" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|BOSS_SAMURAI|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776095015" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|FINAL_BATTLE|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776095187" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_1|BOSS_LYNX_INTERMISSION|1" CompletedCount="1" LossCount="1" EclipseCompletedCount="1" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776102358" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT_INTERMISSION|1" CompletedCount="1" LossCount="1" EclipseCompletedCount="1" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776103948" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER_INTERMISSION|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776104263" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|BOSS_WASP_INTERMISSION|1" CompletedCount="1" LossCount="1" EclipseCompletedCount="1" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776105183" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_5|BOSS_HUNTRESS_INTERMISSION|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776105453" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|BOSS_SAMURAI_INTERMISSION|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776105677" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|MINIBOSS_SHROUD|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776105951" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|7" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|8" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|9" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|10" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|11" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|12" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|13" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|14" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|15" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|16" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|17" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|18" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|19" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|20" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|21" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|22" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|23" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106278" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament|24" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106761" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|MINIBOSS_CYPHER|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106597" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|MINIBOSS_HYPERION|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776106877" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|CLIFFHANGER_STONE_FOREST|1" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="0" RandomizeTimeLeft="0" Level="0" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107246" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|7" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|8" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|9" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|10" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|11" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|12" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|13" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|14" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|15" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107447" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge|16" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107729" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|MINIBOSS_ANCIENT|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776107874" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge1_1|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108012" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge1_1|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108012" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge1_1|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108012" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge1_1|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108012" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge1_1|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108012" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge1_1|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108012" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge1_1|7" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108012" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge1_1|8" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108012" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament2|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108185" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament2|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108185" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament2|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108185" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament2|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108185" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament2|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108185" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament2|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108185" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament2|7" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108185" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Tournament2|8" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108185" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|MINIBOSS_SHROUD2|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108337" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|7" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|8" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|9" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|10" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|11" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|12" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|13" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|14" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|15" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|16" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|17" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|18" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|19" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|20" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|21" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|22" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|23" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Challenge|24" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108588" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108777" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776108978" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge_ECLIPSEMODE|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776109303" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776109545" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776109814" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN|5" CompletedCount="1" LossCount="2" EclipseCompletedCount="1" EclipseLossCount="2" StoryCount="0" CompletedTime="0" TimeLeft="1776110633" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN|6" CompletedCount="1" LossCount="6" EclipseCompletedCount="1" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776117385" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_FightWithMay|1" CompletedCount="1" LossCount="2" EclipseCompletedCount="0" EclipseLossCount="2" StoryCount="0" CompletedTime="0" TimeLeft="1776111241" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Tournament|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776115279" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge_ECLIPSEMODE|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776115338" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge_ECLIPSEMODE|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776115429" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge_ECLIPSEMODE|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776115532" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge_ECLIPSEMODE|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776115741" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge_ECLIPSEMODE|6" CompletedCount="1" LossCount="1" EclipseCompletedCount="1" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776115995" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge_ECLIPSEMODE|7" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776116057" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|Challenge_ECLIPSEMODE|8" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776116189" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Survival|1" CompletedCount="2" LossCount="1" EclipseCompletedCount="2" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776196777" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|FINAL_BATTLE_ECLIPSEMODE|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776118106" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_6|Survival_INTERMISSION|1" CompletedCount="3" LossCount="3" EclipseCompletedCount="3" EclipseLossCount="3" StoryCount="0" CompletedTime="0" TimeLeft="1776255031" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|Tournament|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776116871" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|Challenge|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776118024" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776118404" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Tournament|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776118883" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_5|Survival_INTERMISSION|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776119180" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_4|Survival_INTERMISSION|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776119328" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|Survival_INTERMISSION|1" CompletedCount="1" LossCount="3" EclipseCompletedCount="1" EclipseLossCount="3" StoryCount="0" CompletedTime="0" TimeLeft="1776120139" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|Survival_INTERMISSION|1" CompletedCount="1" LossCount="1" EclipseCompletedCount="1" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776120471" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_1|Survival_INTERMISSION|1" CompletedCount="1" LossCount="1" EclipseCompletedCount="1" EclipseLossCount="1" StoryCount="0" CompletedTime="0" TimeLeft="1776120759" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776177080" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT_ECLIPSEMODE|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776177165" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT_ECLIPSEMODE|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776177238" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT_ECLIPSEMODE|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776177363" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT_ECLIPSEMODE|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776177457" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT_ECLIPSEMODE|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776177572" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_2|BOSS_HERMIT_ECLIPSEMODE|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776177671" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776177836" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776178071" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776178182" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|5" CompletedCount="1" LossCount="8" EclipseCompletedCount="1" EclipseLossCount="8" StoryCount="0" CompletedTime="0" TimeLeft="1776179385" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|6" CompletedCount="0" LossCount="0" EclipseCompletedCount="0" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="0" RandomizeTimeLeft="0" Level="0" />
+        <Fight ID="-1" IDS="ZONE_7|C3_FightWithMay_ECLIPSEMODE|1" CompletedCount="0" LossCount="17" EclipseCompletedCount="0" EclipseLossCount="17" StoryCount="0" CompletedTime="0" TimeLeft="1776257973" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|2" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776197058" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776197212" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|4" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776197402" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|5" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776197562" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|6" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776197662" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_1|BOSS_LYNX_ECLIPSEMODE|1" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776197870" RandomizeTimeLeft="0" Level="52" />
+        <Fight ID="-1" IDS="ZONE_7|C3_Tournament|3" CompletedCount="1" LossCount="0" EclipseCompletedCount="1" EclipseLossCount="0" StoryCount="0" CompletedTime="0" TimeLeft="1776253031" RandomizeTimeLeft="0" Level="52" />
+      </Fights>
+      <SessionSettings>
+        <QualityCondition Value="HIGH" />
+        <AdvertRate Value="100" />
+        <AdvertRaidsRate Value="75" />
+        <AdvertBannersRaidsRate Value="0" />
+        <Disciple Value="0" />
+        <ShowDojoDisciple Value="1" />
+      </SessionSettings>
+      <FBData id="" />
+      <Shop>
+        <Lock Name="VERSIONAL_CONFIGS" />
+        <Lock Name="VERSIONAL_ASSETS" />
+        <Lock Name="ZONE_1" />
+        <Lock Name="ZONE_2" />
+        <Lock Name="ZONE_RAID" />
+        <Lock Name="CLANS" />
+        <Lock Name="MODELS" />
+        <Lock Name="FUNGUS_SET" />
+        <Lock Name="VOLCANO_SET" />
+        <Lock Name="KARCER_SET" />
+        <Lock Name="EVENT_FALL_24" />
+        <Lock Name="EVENT_HW_24" />
+        <Lock Name="ASCENSION" />
+        <Lock Name="AZTEC_24" />
+        <Lock Name="NEW_YEAR_25" />
+        <Lock Name="FOREST_DEMON_25" />
+        <Lock Name="WEEKLY_OFFER_12" />
+        <Lock Name="WEEKLY_OFFER_13" />
+        <Lock Name="WEEKLY_OFFER_14" />
+        <Lock Name="WEEKLY_OFFER_15" />
+        <Lock Name="WEEKLY_OFFER_16" />
+        <Lock Name="WEEKLY_OFFER_17" />
+        <Lock Name="WEEKLY_OFFER_18" />
+        <Lock Name="WEEKLY_OFFER_19" />
+        <Lock Name="WEEKLY_OFFER_20_FUTURIST_MAGIC" />
+        <Lock Name="WEEKLY_OFFER_21" />
+        <Lock Name="AGNISSEAL_OFFER" />
+        <Lock Name="WEEKLY_OFFER_22_GLAIVE_GOD_EATER" />
+        <Lock Name="WEEKLY_OFFER_23_PINK_ENERGYBALL_MAGIC" />
+        <Lock Name="WEEKLY_OFFER_24_EGYPT_ARMOR" />
+        <Lock Name="WEEKLY_OFFER_25_RITUAL_KATANA_WEAPON" />
+        <Lock Name="WEEKLY_OFFER_26_RANGED_ROGUESFORTUNE" />
+        <Lock Name="WEEKLY_OFFER_27_NUNCHAKU_DANCEOFSTATIC" />
+        <Lock Name="WEEKLY_OFFER_28_MAGIC_GAZEOFTHEVOID" />
+        <Lock Name="WEEKLY_OFFER_29_RANGED_NEEDLES_NEMESIS_STINGER" />
+        <Lock Name="WEEKLY_OFFER_30_WEAPON_KUSARIGAMA_SILENT_MOON" />
+        <Lock Name="WEEKLY_OFFER_31_MAGIC_BOMB_SEED_OF_CREATION" />
+        <Lock Name="WEEKLY_OFFER_32_WEAPON_ORDERS_OATH_25" />
+        <Lock Name="WEEKLY_OFFER_33_HELM_VEIL_OF_DAWN_25" />
+        <Lock Name="WEEKLY_OFFER_34_RANGED_WINDS_HARMONY_25" />
+        <Lock Name="WEEKLY_OFFER_35_WEAPON_SEERS_STAFF_25" />
+        <Lock Name="WEEKLY_OFFER_36_MAGIC_SONG_OF_THE_TIDE_25" />
+        <Lock Name="WEEKLY_OFFER_37_RANGED_PATH_OF_HERESY_25" />
+        <Lock Name="SUMMER_FEST_25" />
+        <Lock Name="WEEKLY_OFFER_38_SPARKS_OF_PROMETHEUS_25" />
+        <Lock Name="GIFT_12_YEARS_SF2_NAGINATA" />
+        <Lock Name="WEEKLY_OFFER_39_SHADOW_LORD_25" />
+        <Lock Name="WEEKLY_OFFER_40_OLD_KING_25" />
+        <Lock Name="WEEKLY_OFFER_41_FLAVOR_OF_DEMISE_25" />
+        <Lock Name="WEEKLY_OFFER_42_CLAW_OF_WISDOM_26" />
+        <Lock Name="WEEKLY_OFFER_43_GENTLE_STORM_26" />
+        <Lock Name="WEEKLY_OFFER_44_BLADES_OF_FAITH_26" />
+        <Lock Name="WEEKLY_OFFER_45_CROWN_OF_DESPAIR_26" />
+        <Lock Name="WEEKLY_OFFER_46_DEPTH_OF_HOLINESS_26" />
+        <Lock Name="WEEKLY_OFFER_47_HEART_OF_LILY_26" />
+        <Lock Name="RAID_EVENT" />
+        <Lock Name="RITUAL_HUNGER" />
+        <Lock Name="RITUAL_VULCAN" />
+        <Lock Name="RITUAL_FUNGUS" />
+        <Lock Name="ZONE_3" />
+        <Lock Name="ZONE_4" />
+        <Lock Name="ZONE_5" />
+        <Lock Name="ZONE_6" />
+        <Lock Name="ZONE_6_1" />
+        <Lock Name="ZONE_IM" />
+        <Lock Name="ZONE_7" />
+        <Lock Name="ZONE_7_DONATE" />
+        <Lock Name="ZONE_7_DONATE_CASKET" />
+        <Lock Name="ZONE_7_2" />
+        <Lock Name="ZONE_7_3" />
+      </Shop>
+      <Perks>
+        <Perk Level="2" Name="PERK_DOUBLE_SWEEP" />
+        <Perk Level="3" Name="PERK_COBRA" UpgradeLevel="5" />
+        <Perk Level="4" Name="PERK_DOUBLE_JUMP_KICK" />
+        <Perk Level="5" Name="PERK_AVENGER" UpgradeLevel="2" />
+        <Perk Level="7" Name="PERK_FURIOUS" UpgradeLevel="5" />
+        <Perk Level="8" Name="PERK_ELBOW_STRIKE" />
+        <Perk Level="11" Name="PERK_TWO_FOOT_JUMP_KICK" />
+        <Perk Level="13" Name="PERK_PAIN_RAGE" UpgradeLevel="4" />
+        <Perk Level="14" Name="PERK_BACK_FLIP_KICK" />
+        <Perk Level="17" Name="PERK_SUPLEX" />
+        <Perk Level="20" Name="PERK_FULL_POWER" UpgradeLevel="5" />
+        <Perk Level="26" Name="PERK_BLOCK_BREAKER" UpgradeLevel="7" />
+        <Perk Level="32" Name="PERK_OVERCHARGE" UpgradeLevel="6" />
+        <Perk Level="38" Name="PERK_ENLIGHTENMENT" UpgradeLevel="5" />
+        <Perk Level="45" Name="PERK_RICOCHET" UpgradeLevel="6" />
+      </Perks>
+      <PerkHistory>
+        <Level Value="2" Perk="PERK_DOUBLE_SWEEP" />
+        <Level Value="3" Perk="PERK_COBRA" />
+        <Level Value="4" Perk="PERK_DOUBLE_JUMP_KICK" />
+        <Level Value="5" Perk="PERK_AVENGER" />
+        <Level Value="6" Perk="PERK_COBRA" />
+        <Level Value="7" Perk="PERK_FURIOUS" />
+        <Level Value="8" Perk="PERK_ELBOW_STRIKE" />
+        <Level Value="9" Perk="PERK_COBRA" />
+        <Level Value="10" Perk="PERK_AVENGER" />
+        <Level Value="11" Perk="PERK_TWO_FOOT_JUMP_KICK" />
+        <Level Value="12" Perk="PERK_COBRA" />
+        <Level Value="13" Perk="PERK_PAIN_RAGE" />
+        <Level Value="14" Perk="PERK_BACK_FLIP_KICK" />
+        <Level Value="15" Perk="PERK_PAIN_RAGE" />
+        <Level Value="16" Perk="PERK_FURIOUS" />
+        <Level Value="17" Perk="PERK_SUPLEX" />
+        <Level Value="18" Perk="PERK_PAIN_RAGE" />
+        <Level Value="19" Perk="PERK_COBRA" />
+        <Level Value="20" Perk="PERK_FULL_POWER" />
+        <Level Value="21" Perk="PERK_FULL_POWER" />
+        <Level Value="22" Perk="PERK_FURIOUS" />
+        <Level Value="23" Perk="PERK_FULL_POWER" />
+        <Level Value="24" Perk="PERK_PAIN_RAGE" />
+        <Level Value="25" Perk="PERK_FURIOUS" />
+        <Level Value="26" Perk="PERK_BLOCK_BREAKER" />
+        <Level Value="27" Perk="PERK_BLOCK_BREAKER" />
+        <Level Value="28" Perk="PERK_FURIOUS" />
+        <Level Value="29" Perk="PERK_BLOCK_BREAKER" />
+        <Level Value="30" Perk="PERK_FULL_POWER" />
+        <Level Value="31" Perk="PERK_BLOCK_BREAKER" />
+        <Level Value="32" Perk="PERK_OVERCHARGE" />
+        <Level Value="33" Perk="PERK_FULL_POWER" />
+        <Level Value="34" Perk="PERK_BLOCK_BREAKER" />
+        <Level Value="35" Perk="PERK_OVERCHARGE" />
+        <Level Value="36" Perk="PERK_BLOCK_BREAKER" />
+        <Level Value="37" Perk="PERK_OVERCHARGE" />
+        <Level Value="38" Perk="PERK_ENLIGHTENMENT" />
+        <Level Value="39" Perk="PERK_ENLIGHTENMENT" />
+        <Level Value="40" Perk="PERK_OVERCHARGE" />
+        <Level Value="41" Perk="PERK_ENLIGHTENMENT" />
+        <Level Value="42" Perk="PERK_OVERCHARGE" />
+        <Level Value="43" Perk="PERK_ENLIGHTENMENT" />
+        <Level Value="44" Perk="PERK_BLOCK_BREAKER" />
+        <Level Value="45" Perk="PERK_RICOCHET" />
+        <Level Value="46" Perk="PERK_RICOCHET" />
+        <Level Value="47" Perk="PERK_RICOCHET" />
+        <Level Value="48" Perk="PERK_ENLIGHTENMENT" />
+        <Level Value="49" Perk="PERK_OVERCHARGE" />
+        <Level Value="50" Perk="PERK_RICOCHET" />
+        <Level Value="51" Perk="PERK_RICOCHET" />
+        <Level Value="52" Perk="PERK_RICOCHET" />
+      </PerkHistory>
+      <OpenTricks>
+      </OpenTricks>
+    </Warrior>
+  </Warriors>
+  <Versions>
+    <Version Value="2.42.1" />
+    <DataVersion Value="2.42.1.0" />
+  </Versions>
+  <GameLaunchIndex Value="66" />
+</Root>
