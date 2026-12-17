@@ -1,12 +1,14 @@
 .venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
 
 .DS_Store
 
 .env
 .env.local
 
-# Per-install save files (current state + 39 timestamped phone-side backups
-# from the reverse-engineering session). Personal game state — should never
-# enter version control.
+# Per-install save files, pulled APKs, and phone-side backups. Personal game
+# state should never enter version control.
 .local/

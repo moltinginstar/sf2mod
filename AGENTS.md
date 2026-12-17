@@ -1,6 +1,6 @@
 # Agent instructions
 
-This file is written for an agent getting the repo working against a user's device. The tooling is complete except for one value that is specific to each install of the game; what follows covers how that value is obtained, what to establish with the user before starting, and what not to break along the way. [WRITEUP.md](WRITEUP.md) is the reverse-engineering record and holds the details cited below.
+This file is for agents setting up the repo against a user's device. [WRITEUP.md](WRITEUP.md) holds the reverse-engineering record.
 
 ## Task
 
@@ -9,9 +9,9 @@ The scripts need one input the repo cannot ship: `USER_XML_HASH_DEVICE_VALUE`, w
 Android computes that as `HmacSHA256(<per-user secret>, <length-prefixed signing certificates>)` truncated to its first 64 bits, rendered as 16 lowercase hex digits ([Where the device value comes from](WRITEUP.md#where-the-device-value-comes-from)). Two consequences drive the whole procedure:
 
 - A Play Store install's value cannot be read or computed from outside the app. The HMAC key is a system secret, so there is nothing to reverse. This is the OS sandbox rather than obfuscation.
-- The package name is not an input. Every app signed with the same certificate on the same device and user reads the *same* value.
+- The package name is not an input. Every app signed with the same certificate on the same device and user reads the _same_ value.
 
-So the flow re-signs the game onto a certificate we hold, and then reads the value from a co-signed app:
+`uv run sf2mod setup` pulls the save, re-signs the game using the project's certificate, and reads the value from a co-signed app. To run these steps independently, use the scripts below.
 
 ```sh
 uv run pull_users_xml.py          # save first: the next step wipes the phone-side save
@@ -19,7 +19,7 @@ uv run resign_install.py          # re-sign the game's own APKs with tools/sf2mo
 uv run capture_device_value.py --write-env
 ```
 
-`resign_install.py` only runs `zipalign` and `apksigner` over the APKs already on the device, so nothing is decompiled or patched and nothing depends on the game version. `capture_device_value.py` installs `tools/deviceid-reader.apk` (8 KB, same keystore), reads its `ANDROID_ID`, and uninstalls it.
+`resign_install.py` aligns and signs the APKs already on the device using `apk_sign.py`. `capture_device_value.py` installs `tools/deviceid-reader.apk` (8 KB, same keystore), reads its `ANDROID_ID`, and uninstalls it. Setup requires `adb` and `uv`.
 
 On Android 7 and older, `ANDROID_ID` is device-wide: `capture_device_value.py` reads it directly and no re-signing is needed.
 
@@ -28,7 +28,6 @@ On Android 7 and older, `ANDROID_ID` is device-wide: `capture_device_value.py` r
 Ask for all of these in one message:
 
 - Host OS, and whether `adb devices` lists the device.
-- Whether Android SDK build-tools are installed (`zipalign`, `apksigner`), or `ANDROID_HOME` is set. `resign_install.py` finds them itself but cannot install them.
 - The device's Android version, since API < 26 skips the re-signing entirely.
 - Whether the install holds save progress worth keeping, and whether the account matters to them.
 
@@ -42,12 +41,12 @@ Use the committed `tools/sf2mod.keystore`. The device value is derived from the 
 
 Uninstalling the game, installing the re-signed APKs, and pushing files to the device each need an explicit go-ahead. Note also that a re-signed client violates the game's terms of service and loses Play Store and in-app purchases, which matters for any account the user cares about.
 
-Re-signing changes the device value, so the hash on the save the Play Store copy wrote is no longer valid. Push the pulled save back with `push_users_xml.py` before the first launch of the re-signed game if the user wants their progress.
+Re-signing changes the device value, so the Play Store save needs a new hash. If the user wants to restore their progress, use the restore prompt in `sf2mod setup` or launch the re-signed game until it creates its own save directory, verify the new save, then push the original using `push_users_xml.py`.
 
 Verify the value before editing any save. After the re-signed game has written a save:
 
 ```sh
-uv run pull_users_xml.py && uv run capture_device_value.py
+uv run sf2mod verify
 ```
 
 The recomputed hash must equal the pulled `users.xml.hash`. A mismatch means the value is wrong; stop there. [Verifying it end to end](WRITEUP.md#verifying-it-end-to-end) shows the check against a real install.

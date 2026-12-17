@@ -310,7 +310,7 @@ The app accepted the save.
 
 ## Where the device value comes from
 
-Frida answered *what* the value is but not *what produces it*, which left every user of this repo repeating the instrumentation. The shape of the captured value was the clue: `and_` followed by exactly 16 lowercase hex digits. That rules out Unity's `SystemInfo.deviceUniqueIdentifier`, which on Android is documented as the MD5 of `ANDROID_ID` and so would be 32 hex digits. It is the exact shape of `Settings.Secure.ANDROID_ID` itself, with an `and_` prefix the game adds.
+Frida answered _what_ the value is but not _what produces it_, which left every user of this repo repeating the instrumentation. The shape of the captured value was the clue: `and_` followed by exactly 16 lowercase hex digits. That rules out Unity's `SystemInfo.deviceUniqueIdentifier`, which on Android is documented as the MD5 of `ANDROID_ID` and so would be 32 hex digits. It is the exact shape of `Settings.Secure.ANDROID_ID` itself, with an `and_` prefix the game adds.
 
 AOSP's `SettingsProvider.generateSsaidLocked` shows how that value is produced:
 
@@ -328,9 +328,9 @@ final String ssaid = HexEncoding.encodeToString(m.doFinal(), false).substring(0,
 Two facts follow, and between them they replace the whole Frida procedure:
 
 1. **A Play Store install's value cannot be computed.** The HMAC key is a random secret in the system's ssaid table, readable only by the system. There is no algorithm to recover. This is the OS sandbox rather than obfuscation. It also explains the failed early test: since Android 8.0 the value is scoped per signing key, so `adb shell settings get secure android_id` returns the shell's value, and the value captured under Frida belonged to the repackaged, self-signed build rather than to the Play Store one.
-2. **The package name is not an input.** Only the signing certificates are. Every app signed with the same certificate on the same device and user reads the *same* `ANDROID_ID`.
+2. **The package name is not an input.** Only the signing certificates are. Every app signed with the same certificate on the same device and user reads the _same_ `ANDROID_ID`.
 
-Fact 2 is the lever. Re-signing the game's own APKs, which are unchanged apart from the signature blocks, moves the install onto a certificate we hold, and any other app signed with that certificate then reports the value the game sees. `resign_install.py` does the re-signing with `zipalign` and `apksigner`; `capture_device_value.py` reads the value from `tools/deviceid-reader.apk`, an 8 KB app signed with the same keystore. That path needs no runtime instrumentation and does not depend on the game version.
+Fact 2 is the lever. Re-signing the game's own APKs, which are unchanged apart from the signature blocks, moves the install onto a certificate we hold, and any other app signed with that certificate then reports the value the game sees. `resign_install.py` handles the alignment and v2 re-signing in Python via `apk_sign.py`; `capture_device_value.py` reads the value from `tools/deviceid-reader.apk`, an 8 KB app signed with the same keystore. That path needs no runtime instrumentation and does not depend on the game version.
 
 The old procedure's fragility is worth spelling out by contrast: it needed the obfuscated method name and its RVA, both of which move with every game update.
 
@@ -340,20 +340,20 @@ Checked on a headless `arm64-v8a` emulator running API 36 with the Google Play s
 
 The mechanism first:
 
-| Test | Result |
-| --- | --- |
-| Two different packages, same signing key | identical `ANDROID_ID` |
-| Different signing key | different value |
-| `adb shell`'s own value | different again |
-| Uninstall and reinstall, same key | unchanged |
-| `adb install -r` over a different signature | rejected; uninstall is mandatory |
-| Re-sign an installed package with another key | value moves to that key's value |
-| Co-signed reader app | reports exactly the re-signed app's value |
+| Test                                          | Result                                    |
+| --------------------------------------------- | ----------------------------------------- |
+| Two different packages, same signing key      | identical `ANDROID_ID`                    |
+| Different signing key                         | different value                           |
+| `adb shell`'s own value                       | different again                           |
+| Uninstall and reinstall, same key             | unchanged                                 |
+| `adb install -r` over a different signature   | rejected; uninstall is mandatory          |
+| Re-sign an installed package with another key | value moves to that key's value           |
+| Co-signed reader app                          | reports exactly the re-signed app's value |
 
 Then the game itself, on stock Play-signed builds pulled for both versions (certificate `e139212356aa…`, `CN=Kirill Korepanov, OU=Nekki`):
 
 - On `2.42.1`, the Nekki-signed install wrote `4DF64D4005E028518490028233A4B5FD` for a fresh save, which our value did not reproduce, as expected for a negative control. After `resign_install.py`, the same save content hashed to `DD8ACBD77DC3C8011E751F14A920B9E7`, matching what the re-signed game wrote.
-- `Money` and `Bonus` were edited and pushed; the game accepted the save and later re-saved it on its own, growing `users.xml` from 1.3 KB to 13,890 bytes while keeping the edited values, and the hash *it* wrote (`0AF41B0C22BA8675DCD9EE137B5AE559`) matched the script's output for that file.
+- `Money` and `Bonus` were edited and pushed; the game accepted the save and later re-saved it on its own, growing `users.xml` from 1.3 KB to 13,890 bytes while keeping the edited values, and the hash _it_ wrote (`0AF41B0C22BA8675DCD9EE137B5AE559`) matched the script's output for that file.
 - On `2.46.0`, re-signed the same way, the value was unchanged (it follows the certificate, not the app), and the hash the game wrote for its own fresh save matched again: `CFB9F40E2998F16A944779759F6456F7`.
 - `examples/users.xml` was pushed to that `2.46.0` install. The game loaded it and the HUD showed level `52 MAX`, `30 871 172 892` coins, and `9 999 975 704` gems, with the map open through to the Titan fight. Pulling the save afterwards, the hash the game had written (`B00A253847370061A9BBB91399B39FD7`) again matched the script.
 
