@@ -1,5 +1,7 @@
 # Shadow Fight 2 mod (2026)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 This mod unlocks all levels and equipment, and grants you unlimited money, gems, and enchantments. Android only. Verified end to end on Shadow Fight 2 `2.46.0`; nothing in the setup is tied to a particular game version.
 
 <picture>
