@@ -42,7 +42,8 @@ from hash_users_xml import (
   compute_users_hash,
 )
 
-READER_APK = Path("tools/deviceid-reader.apk")
+REPO_ROOT = Path(__file__).resolve().parent
+READER_APK = REPO_ROOT / "tools" / "deviceid-reader.apk"
 READER_PACKAGE = "dev.sf2mod.deviceid"
 READER_ACTIVITY = f"{READER_PACKAGE}/.ReaderActivity"
 READER_LOG_TAG = "SF2MOD_DEVICE_ID"
@@ -50,13 +51,15 @@ SCOPED_ANDROID_ID_SDK = 26  # Android 8.0, where ANDROID_ID became per signing k
 ANDROID_ID_RE = re.compile(r"^[0-9a-f]{16}$")
 
 
-def run(command: list[str], *, check: bool = True, quiet: bool = False) -> str:
+def run(command: list[str], *, check: bool = True, quiet: bool = False, quiet_cmd: bool = False) -> str:
   """Run a command, echoing it and its output.
 
   ``quiet`` suppresses the output only, for the reads that return the
   device value itself, which stays out of the terminal and out of scrollback.
+  ``quiet_cmd`` suppresses the command echo as well.
   """
-  print("+", " ".join(command))
+  if not quiet_cmd:
+    print("+", " ".join(command))
   result = subprocess.run(command, check=check, text=True, capture_output=True)
   if result.stdout and not quiet:
     print(result.stdout.rstrip())
@@ -68,22 +71,29 @@ def run(command: list[str], *, check: bool = True, quiet: bool = False) -> str:
 def check_adb_available() -> None:
   if shutil.which("adb") is None:
     print(
-      "adb not found in PATH. Install Android platform-tools and ensure adb is on $PATH.",
+      "adb not found in PATH. Install Android platform-tools:\n"
+      "  Windows: winget install Google.PlatformTools\n"
+      "  macOS:   brew install android-platform-tools\n"
+      "  Linux:   sudo apt install adb",
       file=sys.stderr,
     )
     sys.exit(1)
   devices = [
     line.split("\t")[0]
-    for line in subprocess.run(
-      ["adb", "devices"], check=True, text=True, capture_output=True
-    ).stdout.splitlines()[1:]
+    for line in subprocess.run(["adb", "devices"], check=True, text=True, capture_output=True).stdout.splitlines()[1:]
     if line.strip().endswith("\tdevice")
   ]
   if not devices:
     print("No device in state 'device'. Plug the phone in and accept the USB debugging prompt.", file=sys.stderr)
     sys.exit(1)
+  serial = os.environ.get("ANDROID_SERIAL")
   if len(devices) > 1:
-    print(f"More than one device attached ({', '.join(devices)}). Detach the others.", file=sys.stderr)
+    if serial and serial in devices:
+      return
+    print(
+      f"More than one device attached ({', '.join(devices)}). Detach the others or set ANDROID_SERIAL.",
+      file=sys.stderr,
+    )
     sys.exit(1)
 
 
@@ -103,8 +113,8 @@ def confirm(prompt: str, *, assume_yes: bool) -> bool:
   return input(f"{prompt} [y/N] ").strip().lower() in {"y", "yes"}
 
 
-def read_via_settings_provider() -> str:
-  return run(["adb", "shell", "settings", "get", "secure", "android_id"], quiet=True)
+def read_via_settings_provider(*, quiet_cmd: bool = False) -> str:
+  return run(["adb", "shell", "settings", "get", "secure", "android_id"], quiet=True, quiet_cmd=quiet_cmd)
 
 
 def read_via_reader_apk(*, assume_yes: bool, keep_reader: bool) -> str:
@@ -156,7 +166,6 @@ def verify_against_phone_hash(device_value: str, saves_dir: Path) -> bool | None
   salt = build_salt(
     full_salt=None,
     device_value=device_value,
-    android_id=None,
     app_id=os.environ.get("USER_XML_HASH_APP_ID", DEFAULT_APP_ID),
     salt_suffix=os.environ.get("USER_XML_HASH_SALT_SUFFIX", DEFAULT_SALT_SUFFIX),
   )
@@ -181,16 +190,8 @@ def write_env(device_value: str, env_path: Path) -> None:
   print(f"Wrote USER_XML_HASH_DEVICE_VALUE to {env_path}")
 
 
-def main() -> int:
-  load_dotenv()
-
-  parser = argparse.ArgumentParser(description="Read the save-hash device value from a connected phone.")
-  parser.add_argument("--write-env", type=Path, nargs="?", const=Path(".env"), help="Write the value to .env (default path: .env).")
-  parser.add_argument("--keep-reader", action="store_true", help="Leave the reader APK installed instead of uninstalling it.")
-  parser.add_argument("--saves-dir", type=Path, default=Path(".local/saves"), help="Where to look for a pulled save pair to verify against.")
-  parser.add_argument("--yes", action="store_true", help="Do not prompt before installing the reader APK.")
-  args = parser.parse_args()
-
+def capture_device_value(*, assume_yes: bool = False, keep_reader: bool = False) -> tuple[str, int]:
+  """Read the device value (`and_<16 hex>`) and SDK level from the connected device."""
   check_adb_available()
   sdk = device_sdk()
 
@@ -199,13 +200,35 @@ def main() -> int:
     android_id = read_via_settings_provider()
   else:
     print(f"API level {sdk}: ANDROID_ID is scoped per signing key, reading it via the reader APK.")
-    android_id = read_via_reader_apk(assume_yes=args.yes, keep_reader=args.keep_reader)
+    android_id = read_via_reader_apk(assume_yes=assume_yes, keep_reader=keep_reader)
 
   if not ANDROID_ID_RE.match(android_id):
-    print(f"Did not get a 16-hex-digit ANDROID_ID (got {android_id!r}).", file=sys.stderr)
-    return 1
+    print("Did not get a valid ANDROID_ID.", file=sys.stderr)
+    sys.exit(1)
 
-  device_value = f"and_{android_id}"
+  return f"and_{android_id}", sdk
+
+
+def main() -> int:
+  load_dotenv()
+
+  parser = argparse.ArgumentParser(description="Read the save-hash device value from a connected phone.")
+  parser.add_argument(
+    "--write-env", type=Path, nargs="?", const=Path(".env"), help="Write the value to .env (default path: .env)."
+  )
+  parser.add_argument(
+    "--keep-reader", action="store_true", help="Leave the reader APK installed instead of uninstalling it."
+  )
+  parser.add_argument(
+    "--saves-dir",
+    type=Path,
+    default=Path(".local/saves"),
+    help="Where to look for a pulled save pair to verify against.",
+  )
+  parser.add_argument("--yes", action="store_true", help="Do not prompt before installing the reader APK.")
+  args = parser.parse_args()
+
+  device_value, _ = capture_device_value(assume_yes=args.yes, keep_reader=args.keep_reader)
   print("Device value captured (16 hex digits, not printed here).")
 
   verdict = verify_against_phone_hash(device_value, args.saves_dir.resolve())

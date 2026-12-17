@@ -1,9 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
 [project]
 name = "sf2mod"
-version = "0.1.0"
+version = "0.2.0"
+description = "Offline Shadow Fight 2 save editor, APK catalog extractor, and pure-Python APK re-signer for Android"
+readme = "README.md"
 requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
+    "cryptography>=42.0.0",
     "python-dotenv>=1.2.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/moltinginstar/sf2mod"
+Source = "https://github.com/moltinginstar/sf2mod"
+
+[project.scripts]
+sf2mod = "sf2mod:main"
+
+[tool.hatch.build.targets.wheel]
+only-include = [
+    "apk_catalog.py",
+    "apk_sign.py",
+    "capture_device_value.py",
+    "hash_users_xml.py",
+    "pull_users_xml.py",
+    "push_users_xml.py",
+    "resign_install.py",
+    "save_editor.py",
+    "sf2mod.py",
+    "assets/fonts",
+    "icons",
+    "tools/deviceid-reader.apk",
+    "tools/sf2mod.keystore",
+    "web_ui.html",
+    "web_ui.py",
 ]
 
 [dependency-groups]
@@ -14,3 +49,11 @@ dev = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+indent-width = 2
+
+[tool.ruff.lint]
+ignore = ["E722", "E731", "F722"]
+extend-select = ["I"]

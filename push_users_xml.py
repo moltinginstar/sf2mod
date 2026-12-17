@@ -11,14 +11,17 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
+from capture_device_value import check_adb_available
 from hash_users_xml import (
   DEFAULT_APP_ID,
   DEFAULT_SALT_SUFFIX,
   build_salt,
   compute_users_hash,
 )
+from pull_users_xml import adb_path, adb_userdata_dir
 
 DEFAULT_PACKAGE = "com.nekki.shadowfight"
+ADB_SHELL_UID = "2000"
 
 
 def run(command: list[str], *, check: bool = True) -> subprocess.CompletedProcess[str]:
@@ -26,8 +29,22 @@ def run(command: list[str], *, check: bool = True) -> subprocess.CompletedProces
   return subprocess.run(command, check=check, text=True)
 
 
-def adb_path(package: str, filename: str) -> str:
-  return f"/sdcard/Android/data/{package}/files/userdata/{filename}"
+def require_game_created_save_dir(package: str) -> None:
+  result = subprocess.run(
+    ["adb", "shell", "stat", "-c", "%u", adb_userdata_dir(package)],
+    check=False,
+    text=True,
+    capture_output=True,
+  )
+  # Android 16 denies the game access when adb shell created this directory.
+  if result.returncode != 0 or result.stdout.strip() == ADB_SHELL_UID:
+    raise SystemExit("Launch the game and wait for it to create its first save before pushing files.")
+
+
+def new_snapshot_dir(backup_dir: Path) -> Path:
+  snapshot_dir = (backup_dir / datetime.now().strftime("%Y%m%d-%H%M%S%f")).resolve()
+  snapshot_dir.mkdir(parents=True)
+  return snapshot_dir
 
 
 def default_hash_path(xml_path: Path) -> Path:
@@ -65,27 +82,100 @@ def push_pair(
 
 
 def restore_backup(package: str, backup: Path) -> int:
+  check_adb_available()
   backup = backup.resolve()
-  required = [
-    "users.xml",
-    "users.xml.hash",
-    "users_backup.xml",
-    "users_backup.xml.hash",
-  ]
+  required = ["users.xml", "users.xml.hash"]
+  optional_backup = ["users_backup.xml", "users_backup.xml.hash"]
   missing = [name for name in required if not (backup / name).exists()]
   if missing:
     raise SystemExit(f"Backup {backup} is missing: {', '.join(missing)}")
 
+  to_push = list(required)
+  if all((backup / name).exists() for name in optional_backup):
+    to_push.extend(optional_backup)
+
+  require_game_created_save_dir(package)
   print(
     "Pushing raw backup bytes to the phone. This skips hash recomputation "
     "and assumes the backup directory contents are trusted."
   )
   run(["adb", "shell", "am", "force-stop", package])
-  for filename in required:
+  for filename in to_push:
     run(["adb", "push", str(backup / filename), adb_path(package, filename)])
 
   print("Restored backup. Launch the app manually.")
   return 0
+
+
+def push_save(
+  xml_path: Path,
+  *,
+  package: str = DEFAULT_PACKAGE,
+  full_salt: str | None = None,
+  device_value: str | None = None,
+  app_id: str | None = None,
+  salt_suffix: str | None = None,
+  backup_dir: Path = Path(".local/backups"),
+  no_pre_push_snapshot: bool = False,
+  no_backup_slot: bool = False,
+  mirror_main_to_backup: bool = False,
+) -> Path | None:
+  """Hash and push ``xml_path`` to the connected device; returns snapshot dir if taken."""
+  check_adb_available()
+  xml_path = xml_path.resolve()
+  if not xml_path.exists():
+    raise SystemExit(f"XML file does not exist: {xml_path}")
+
+  salt = build_salt(
+    full_salt=full_salt if full_salt is not None else os.environ.get("USER_XML_HASH_SALT"),
+    device_value=device_value if device_value is not None else os.environ.get("USER_XML_HASH_DEVICE_VALUE"),
+    app_id=app_id if app_id is not None else os.environ.get("USER_XML_HASH_APP_ID", DEFAULT_APP_ID),
+    salt_suffix=salt_suffix
+    if salt_suffix is not None
+    else os.environ.get("USER_XML_HASH_SALT_SUFFIX", DEFAULT_SALT_SUFFIX),
+  )
+  if salt is None:
+    raise SystemExit(
+      "No device value available. Run `uv run sf2mod setup` (or set "
+      "USER_XML_HASH_DEVICE_VALUE in .env, or pass --device-value / --salt)."
+    )
+  require_game_created_save_dir(package)
+  hash_path = write_hash(xml_path, salt)
+
+  backup_xml_path = None
+  backup_hash_path = None
+  if not no_backup_slot:
+    candidate_backup_xml = xml_path.with_name("users_backup.xml")
+    if mirror_main_to_backup or not candidate_backup_xml.exists():
+      backup_xml_path = xml_path
+      backup_hash_path = hash_path
+      print(f"Backup slot will mirror {xml_path.name} (same content, same hash {hash_path.read_text().strip()})")
+    else:
+      backup_xml_path = candidate_backup_xml.resolve()
+      backup_hash_path = write_hash(backup_xml_path, salt)
+
+  snapshot_dir: Path | None = None
+  if not no_pre_push_snapshot:
+    snapshot_dir = new_snapshot_dir(backup_dir)
+    pulled_any = False
+    for name in ("users.xml", "users.xml.hash", "users_backup.xml", "users_backup.xml.hash"):
+      res = run(["adb", "pull", adb_path(package, name), str(snapshot_dir / name)], check=False)
+      if res.returncode == 0:
+        pulled_any = True
+    if pulled_any:
+      print(f"Phone-side backup saved under {snapshot_dir}")
+    else:
+      snapshot_dir.rmdir()
+      snapshot_dir = None
+
+  push_pair(
+    package,
+    xml_path,
+    hash_path,
+    backup_xml_path=backup_xml_path,
+    backup_hash_path=backup_hash_path,
+  )
+  return snapshot_dir
 
 
 def main() -> int:
@@ -93,8 +183,7 @@ def main() -> int:
 
   parser = argparse.ArgumentParser(
     description=(
-      "Compute users.xml.hash for a local users.xml and push both files to "
-      "Shadow Fight 2's main and backup save slots."
+      "Compute users.xml.hash for a local users.xml and push both files to Shadow Fight 2's main and backup save slots."
     )
   )
   parser.add_argument("xml", nargs="?", type=Path, default=Path(".local/saves/users.xml"))
@@ -153,54 +242,17 @@ def main() -> int:
   if args.restore is not None:
     return restore_backup(args.package, args.restore)
 
-  xml_path = args.xml.resolve()
-  if not xml_path.exists():
-    raise SystemExit(f"XML file does not exist: {xml_path}")
-
-  salt = build_salt(
+  push_save(
+    args.xml,
+    package=args.package,
     full_salt=args.full_salt,
     device_value=args.device_value,
     app_id=args.app_id,
     salt_suffix=args.salt_suffix,
-  )
-  if salt is None:
-    raise SystemExit(
-      "No device value available. Set USER_XML_HASH_DEVICE_VALUE in .env "
-      "(see .env.example) or pass --device-value. Alternatively, set "
-      "USER_XML_HASH_SALT or pass --salt to bypass device-value entirely."
-    )
-  hash_path = write_hash(xml_path, salt)
-
-  backup_xml_path = None
-  backup_hash_path = None
-  if not args.no_backup_slot:
-    candidate_backup_xml = xml_path.with_name("users_backup.xml")
-    if args.mirror_main_to_backup or not candidate_backup_xml.exists():
-      backup_xml_path = xml_path
-      backup_hash_path = hash_path
-      print(
-        f"Backup slot will mirror {xml_path.name} "
-        f"(same content, same hash {hash_path.read_text()})"
-      )
-    else:
-      backup_xml_path = candidate_backup_xml.resolve()
-      backup_hash_path = write_hash(backup_xml_path, salt)
-
-  if not args.no_pre_push_snapshot:
-    backup_dir = (args.backup_dir / datetime.now().strftime("%Y%m%d-%H%M%S%f")).resolve()
-    backup_dir.mkdir(parents=True, exist_ok=True)
-    run(["adb", "pull", adb_path(args.package, "users.xml"), str(backup_dir / "users.xml")], check=False)
-    run(["adb", "pull", adb_path(args.package, "users.xml.hash"), str(backup_dir / "users.xml.hash")], check=False)
-    run(["adb", "pull", adb_path(args.package, "users_backup.xml"), str(backup_dir / "users_backup.xml")], check=False)
-    run(["adb", "pull", adb_path(args.package, "users_backup.xml.hash"), str(backup_dir / "users_backup.xml.hash")], check=False)
-    print(f"Phone-side backup saved under {backup_dir}")
-
-  push_pair(
-    args.package,
-    xml_path,
-    hash_path,
-    backup_xml_path=backup_xml_path,
-    backup_hash_path=backup_hash_path,
+    backup_dir=args.backup_dir,
+    no_pre_push_snapshot=args.no_pre_push_snapshot,
+    no_backup_slot=args.no_backup_slot,
+    mirror_main_to_backup=args.mirror_main_to_backup,
   )
 
   print("Done. Launch the app manually.")

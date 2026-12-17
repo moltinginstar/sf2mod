@@ -15,7 +15,6 @@ from hash_users_xml import (
   normalized_xml_text,
 )
 
-
 # Documented salt for the end-to-end test. The default is the placeholder
 # salt from the writeup (uses placeholder device value `a1b2c3d4e5f6a7b`), so
 # the public repo ships without leaking the install-specific value. To run
@@ -49,23 +48,17 @@ def test_normalized_xml_text_trims_lines(tmp_path: Path) -> None:
 
 
 def test_build_salt_strips_and_prefix() -> None:
-  salt = build_salt(
-    full_salt=None, device_value="and_abc123", app_id="x", salt_suffix="y"
-  )
+  salt = build_salt(full_salt=None, device_value="and_abc123", app_id="x", salt_suffix="y")
   assert salt == "abc123xy"
 
 
 def test_build_salt_full_salt_overrides_components() -> None:
-  salt = build_salt(
-    full_salt="override", device_value="and_abc", app_id="x", salt_suffix="y"
-  )
+  salt = build_salt(full_salt="override", device_value="and_abc", app_id="x", salt_suffix="y")
   assert salt == "override"
 
 
 def test_build_salt_returns_none_when_all_sources_missing() -> None:
-  salt = build_salt(
-    full_salt=None, device_value=None, app_id="x", salt_suffix="y"
-  )
+  salt = build_salt(full_salt=None, device_value=None, app_id="x", salt_suffix="y")
   assert salt is None
 
 
@@ -111,7 +104,9 @@ def test_cli_allow_first_stage_writes_first_stage(tmp_path: Path, monkeypatch: p
   assert out.read_text().strip() == md5_hex(b"<Root/>")
 
 
-def test_cli_no_write_with_no_salt_succeeds(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]) -> None:
+def test_cli_no_write_with_no_salt_succeeds(
+  tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
   from hash_users_xml import main as hash_main
 
   monkeypatch.setattr("hash_users_xml.load_dotenv", lambda: None)

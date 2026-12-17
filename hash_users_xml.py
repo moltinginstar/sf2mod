@@ -6,7 +6,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import os
-import sys
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -48,8 +47,7 @@ def build_salt(
     return full_salt
   if device_value is None:
     return None
-  if device_value.startswith("and_"):
-    device_value = device_value[4:]
+  device_value = device_value.removeprefix("and_")
   return device_value + app_id + salt_suffix
 
 
